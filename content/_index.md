@@ -4,7 +4,7 @@ toc: false
 imageZoom: false
 ---
 
-{{< figure src="/images/brand/logo-extended-cut.webp" alt="Baner FOSSGralnii" width="80%" >}}
+{{< figure src="/images/brand/logo-extended-cut.svg" alt="Baner FOSSGralnii" width="70%" >}}
 
 **FOSSGralnia** to internetowa inicjatywa, mająca na celu propagowanie gier komputerowych wydawanych na licencjach klasyfikowanych jako _"Free and Open Source Software"_ ( _"Wolne i otwarte oprogramowanie"_) poprzez organizowanie wydarzeń online, jak również offline.
 
