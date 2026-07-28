@@ -40,13 +40,16 @@ params:
 
   externalLinkDecoration: true
 
+  images:
+    - "images/brand/logo-extended.webp"
+
   # banner:
 
   navbar:
     displayTitle: true
     displayLogo: true
     logo:
-      path: favicon.svg
+      path: images/brand/logo.svg
       link: /
       width: 65
       height: 65
