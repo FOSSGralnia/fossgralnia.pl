@@ -1,7 +1,70 @@
 baseURL: https://fossgralnia.pl/
-locale: pl-PL
 title: FOSSGralnia
+
+defaultContentLanguage: pl
+languages:
+  pl:
+    label: polski
+    locale: pl-PL
+timeZone: Europe/Warsaw
 
 module:
   imports:
     - path: github.com/imfing/hextra
+
+menu:
+  main:
+    - name: Blog
+      pageRef: /blog
+      weight: 1
+    - name: Wiki
+      pageRef: /wiki
+      weight: 2
+    - name: O nas
+      pageRef: /o-nas
+      weight: 3
+    - name: Archiwum
+      pageRef: /archiwum
+      weight: 4
+    - name: Search
+      weight: 5
+      params:
+        type: search
+    - name: Theme Toggle
+      weight: 6
+      params:
+        type: theme-toggle
+
+params:
+  # description: TODO
+
+  externalLinkDecoration: true
+
+  # banner:
+
+  navbar:
+    displayTitle: true
+    displayLogo: false
+    # logo:
+    # path: images/logo.svg
+    # dark: images/logo-dark.svg
+    # link: /
+    # width: 40
+    # height: 20
+
+  theme:
+    # light | dark | system
+    default: system
+    displayToggle: false
+
+  displayUpdatedDate: true
+
+  blog:
+    list:
+      displayTags: true
+
+  toc:
+    displayTags: true
+
+  imageZoom:
+    enable: true
