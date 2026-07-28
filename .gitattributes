@@ -1,10 +1,16 @@
 * text=auto eol=lf
 
+# Documents
+*.pdf binary
+# Images
 *.gif binary
+*.ico binary
 *.jpeg binary
 *.jpg binary
 *.png binary
 *.webp binary
+# Fonts
+*.woff2 binary
 *.png filter=lfs diff=lfs merge=lfs -text
 *.jpg filter=lfs diff=lfs merge=lfs -text
 *.webp filter=lfs diff=lfs merge=lfs -text
