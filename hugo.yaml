@@ -20,9 +20,9 @@ menu:
     - name: Wiki
       pageRef: /wiki
       weight: 2
-    - name: O nas
-      pageRef: /o-nas
-      weight: 3
+    # - name: O nas
+    #   pageRef: /o-nas
+    #   weight: 3
     - name: Archiwum
       pageRef: /archiwum
       weight: 4
