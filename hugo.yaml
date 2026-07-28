@@ -36,7 +36,7 @@ menu:
         type: theme-toggle
 
 params:
-  # description: TODO
+  description: "Popularyzujemy gry komputerowe wydawane na licencjach otwartoźródłowych poprzez organizowanie wydarzeń online oraz offline."
 
   externalLinkDecoration: true
 
