@@ -41,7 +41,8 @@ params:
   externalLinkDecoration: true
 
   images:
-    - "images/brand/logo-extended.webp"
+    # Open Graph image
+    - "images/brand/logo-extended-horizontal-solid.webp"
 
   # banner:
 
