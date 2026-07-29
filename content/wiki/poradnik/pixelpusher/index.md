@@ -4,10 +4,10 @@ title: 'Pixelpusher'
 weight: 7
 params:
   images:
-    - "pixelpusher.webp"
+    - "/images/games/pixelpusher.webp"
 ---
 
-{{< figure src="pixelpusher.webp" alt="Gameplay Pixelpusher" >}}
+{{< figure src="/images/games/pixelpusher.webp" alt="Gameplay Pixelpusher" >}}
 
 Pixelpusher to niezależna, otwartoźródłowa gra sieciowa, w której graczom przyjdzie pokierować dronami. Celem graczy będzie pokonać przeciwników, wykorzystując w tym celu pozycjonowanie swoich dronów. Gra jest niezwykle szybka i wystarczą dwie minuty, by załapać, o co w niej chodzi.
 

@@ -5,10 +5,10 @@ weight: 1
 prev: /wiki/poradnik
 params:
   images:
-    - "armagetron-advanced.webp"
+    - "/images/games/armagetron-advanced.webp"
 ---
 
-{{< figure src="armagetron-advanced.webp" alt="Gameplay Armagetron Advanced" >}}
+{{< figure src="/images/games/armagetron-advanced.webp" alt="Gameplay Armagetron Advanced" >}}
 
 **Armagetron Advanced** to niewielka sieciowa gra przypominająca klasycznego Snake'a i czerpiąca mocną inspirację ze sceny z motocyklami w filmie _Tron_. Celem graczy jest kierować szybkim jednośladem, pozostawiającym po sobie "ślad" w postaci fizycznej ściany. Żeby wygrać, musimy tak kierować naszym pojazdem, by nie zderzyć się z żadną ze ścian i jednocześnie przeżyć pozostałych graczy.
 

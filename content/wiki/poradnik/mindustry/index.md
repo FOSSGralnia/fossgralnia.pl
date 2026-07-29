@@ -4,10 +4,10 @@ title: 'Mindustry'
 weight: 3
 params:
   images:
-    - "mindustry.webp"
+    - "/images/games/mindustry.webp"
 ---
 
-{{< figure src="mindustry.webp" alt="Gameplay Mindustry" >}}
+{{< figure src="/images/games/mindustry.webp" alt="Gameplay Mindustry" >}}
 
 **Mindustry** to strategiczna gra, łącząca w sobie sandbox oraz tower defense, w której naszym zadaniem będzie odpierać kolejne fale naszych przeciwników przy jednoczesnym rozwijaniu naszej infrastruktury wydobywczej. W tym celu będziemy budowali kolejne budynki, produkcyjne, jak również taśmociągi i rury doprowadzające wydobyte przez nas surowce do naszej bazy głównej, jak i do budowli obronnych, które do działania będą tychże surowców potrzebować.
 

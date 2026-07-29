@@ -4,10 +4,10 @@ title: 'Tabletop Club'
 weight: 9
 params:
   images:
-    - "tabletop-club.webp"
+    - "/images/games/tabletop-club.webp"
 ---
 
-{{< figure src="tabletop-club.webp" alt="Gameplay Tabletop Club" >}}
+{{< figure src="/images/games/tabletop-club.webp" alt="Gameplay Tabletop Club" >}}
 
 **Tabletop Club** to wirtualna platforma, która przenosi gry planszowe i karciane do świata online. Dzięki niej możesz grać w klasyczne i nowoczesne gry planszowe z przyjaciółmi lub z innymi graczami z całego świata, bez konieczności spotykania się osobiście. Możesz wybrać różne tryby gry, dostosować zasady i korzystać z przyjaznych narzędzi, które ułatwiają rozgrywkę. Gry dostarczamy sobie sami - możemy je znaleźć w internecie lub przygotować je samodzielnie, dzięki obsłudze tworzenia własnych zasobów.
 

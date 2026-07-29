@@ -1,0 +1,15 @@
+---
+date: "2025-05-18T16:08:53+02:00"
+title: 'Rozgrywki w 0 A.D. już w piątek 23 maja'
+authors: [FOSSGralnia]
+tags:
+  - ogloszenia
+---
+
+Hej FOSSGracze! 👋
+
+Maj nas nie oszczędza. Niemniej jednak dalej jesteśmy i myślimy regularnie o gierkach FOSS.
+
+W związku z tym chcielibyśmy zaprosić Was na najbliższy piątek 23 maja od godziny 18.00 na rozgrywki w 0 A.D. Zapraszamy tak graczy, którzy w 0 A.D. już trochę grali, jak również i tych nowych.
+
+Standardowo znajdziecie nas na Matrixie oraz Mumblu. Do zobaczenia!

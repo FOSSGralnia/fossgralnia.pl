@@ -4,10 +4,10 @@ title: 'Teeworlds'
 weight: 10
 params:
   images:
-    - "teeworlds.webp"
+    - "/images/games/teeworlds.webp"
 ---
 
-{{< figure src="teeworlds.webp" alt="Gameplay Teeworlds" >}}
+{{< figure src="/images/games/teeworlds.webp" alt="Gameplay Teeworlds" >}}
 
 Teeworlds to dynamiczna retro-strzelanka 2D w kreskówkowej stylistyce, w której biegamy małymi okrągłymi stworkami i naszym zadaniem jest zaliczać zabicia (tzw. fragi) na innych przeciwnikach.
 

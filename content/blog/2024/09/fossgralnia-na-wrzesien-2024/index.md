@@ -26,7 +26,7 @@ Mile widziane osoby zarówno doświadczone, jak i nowe. Sugerowany jest co najmn
 **Organizator:** Szkodnix
 
 Piątek trzynastego uznawany jest za niezwykle pechowy dzień. W związku z tym będziemy mieli dobre wymówki, kiedy akurat ten jeden strzał, który miał trafić celu, chybi 😅  
-W ten niezwykły piątek pogramy sobie w dwie gry, w których tak łatwo o pecha: [Hedgewars](https://fossgralnia.tojest.dev/hedgewars/) (18-20) oraz [SuperTuxKart](https://fossgralnia.tojest.dev/supertuxkart/) (20-22).
+W ten niezwykły piątek pogramy sobie w dwie gry, w których tak łatwo o pecha: [Hedgewars](/wiki/poradnik/hedgewars) (18-20) oraz [SuperTuxKart](/wiki/poradnik/supertuxkart) (20-22).
 
 ## 🏆 Turniej 2v2 w Hypersomnia z okazji Software Freedom Day 🏆
 
