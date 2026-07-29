@@ -13,21 +13,21 @@ Jest już po p-i-w-o, a więc czas najwyższy wrócić do właściwego grania. W
 
 🗓️ **Xoniedziałek z FOSSGralnią** 🗓️
 
-**Dzień:** poniedziałek, 16 czerwca 2025, g. 18.00-21.00  
+**Dzień:** poniedziałek, 16 czerwca 2025, g. 18.00-21.00
 **Organizator:** Szkodnix
 
 Zacznijmy kolejny tydzień z przytupem. Zapraszam wszystkich na miły wieczór z Xonoticiem. Postrzelamy się, pogadamy, ogólnie pochillujemy. Jeśli znajdą się chętni by potem zmienić grę na inną, też to uwzględnimy.
 
 ⚔️ **Starożytna bitka w Boże Ciało** ⚔️
 
-**Dzień:** czwartek, 19 czerwca 2025, g. 18.00-21.00  
+**Dzień:** czwartek, 19 czerwca 2025, g. 18.00-21.00
 **Organizator:** Szkodnix
 
 Podobno ktoś był zainteresowany 0 A.D. I my jesteśmy! Zapraszam na kilka partyjek w tę jakże piękną strategię czasu rzeczywistego. Wierzymy, że odnajdą się w niej nie tylko fani Age of Empires.
 
 🗺️ **Trening do turnieju w OpenHV** 🗺️
 
-**Dzień:** wtorek, 24 czerwca 2025, g. 20.00-21.30  
+**Dzień:** wtorek, 24 czerwca 2025, g. 20.00-21.30
 **Organizator:** Szkodnix
 
 We wtorek 24 czerwca poćwiczymy jako FOSSGralnia do zbliżającego się turnieju w OpenHV, który odbędzie się w sobotę w tym samym tygodniu. Przy okazji sprawdzimy, jak po tych kilku latach zmian wygląda obecnie gra po premierze najnowszej wersji stabilnej. Zapraszamy też osoby nowe, które chciałyby poznać podstawy rozgrywki.

@@ -14,7 +14,7 @@ W tym miesiącu pogramy w łącznie sześć gier, z czego chcemy wrócić do for
 
 🗓️ **FOSSGralnia zabawia w święto** 🗓️
 
-**Dzień:** piątek, 15 sierpnia 2025, g. 17.00-21.30  
+**Dzień:** piątek, 15 sierpnia 2025, g. 17.00-21.30
 **Harmonogram:**
 
 - 17.00 - 18.30 - Hedgewars
@@ -25,7 +25,7 @@ W piątek mamy święto wolne od pracy, a co za tym idzie, grzechem byłoby nie 
 
 🗓️ **Końcówka sierpnia z FOSSGralnią** 🗓️
 
-**Dzień:** sobota, 30 sierpnia 2025, g. 17.00-21.30  
+**Dzień:** sobota, 30 sierpnia 2025, g. 17.00-21.30
 **Harmonogram:**
 
 - 17.00 - 18.30 - Xonotic

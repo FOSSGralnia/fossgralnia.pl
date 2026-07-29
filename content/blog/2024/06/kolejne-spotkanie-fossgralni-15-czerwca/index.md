@@ -12,8 +12,8 @@ Głosować na pozostałe dwie gry możecie poprzez specjalny formularz dostępn
 
 Harmonogram przedstawia się następująco:
 
-17:00-18:30 – Hedgewars  
-18:30-20:00 – Xonotic  
+17:00-18:30 – Hedgewars
+18:30-20:00 – Xonotic
 20:00-21:00 – Mindustry
 
 Ponadto jeśli będziecie w ten weekend na Pyrkonie w Poznaniu, będziecie mieli szansę spotkać jednego z organizatorów FOSSGralni, Szkodnix'a jako uczestnika. Dajcie znać jeśli się wybieracie!

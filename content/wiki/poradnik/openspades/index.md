@@ -16,7 +16,7 @@ OpenSpades to otwarta implementacja nieistniejącej już komercyjnej gry Ace of 
 Użytkownicy Linuksa mogą pobrać grę tylko i wyłącznie poprzez bezpośrednią kompilację z oficjalnego [repozytorium gry](https://github.com/yvt/openspades), lub jako paczkę [Flatpak](https://flathub.org/pl/apps/jp.yvt.OpenSpades) lub [Snap](https://snapcraft.io/openspades). Posiadacze komercyjnych systemów takich jak Windows czy macOS mogą pobrać grę bezpośrednio z [GitHuba](https://github.com/yvt/openspades/releases).
 
 {{< callout type="warning" >}}
-  O ile silnik gry jest w 100% otwarty, gra zawiera **niewolne tekstury i dźwięki** skopiowane z oryginalnej gry bez wyraźnej zgody twórców!  
+  O ile silnik gry jest w 100% otwarty, gra zawiera **niewolne tekstury i dźwięki** skopiowane z oryginalnej gry bez wyraźnej zgody twórców!
   Dzięki naszym przyjaciołom z onFOSS istnieje możliwość całkowitego zastąpienia tych zasobów otwartymi zamiennikami. W tym celu należy pobrać plik [pak001-Free.pak](https://github.com/DeathByDenim/openspades-free-pak/releases/download/latest/pak001-Free.pak) i wgrać go do folderu _Resources_ w katalogu z grą. Plik _pak000-Nonfree.pak_ z niewolnymi zasobami można opcjonalnie usunąć (domyślnie pliki są podmieniane).
 {{< /callout >}}
 

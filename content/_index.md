@@ -14,8 +14,8 @@ Zależy nam na pokazaniu gier FOSS jako atrakcyjnych alternatyw do tytułów kom
 
 {{< figure src="/images/mini-pc.webp" alt="Mini PC" width="300" >}}
 
-Wiele otwartoźródłowych gier pójdzie nawet na "ziemniakach".  
-FOSSGralnia promuje gry, które nie dyskryminują nikogo z powodu mocy komputera.  
+Wiele otwartoźródłowych gier pójdzie nawet na "ziemniakach".
+FOSSGralnia promuje gry, które nie dyskryminują nikogo z powodu mocy komputera.
 I dają przy tym mnóstwo zabawy.
 
 ## Komunikacja

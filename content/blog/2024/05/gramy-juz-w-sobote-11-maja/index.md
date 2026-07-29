@@ -14,8 +14,8 @@ Głosować na pozostałe dwie gry możecie poprzez specjalny formularz dostępny
 
 Harmonogram przedstawia się następująco:
 
-17:00-18:30 - Mindustry  
-18:30-20:00 - Hedgewars  
+17:00-18:30 - Mindustry
+18:30-20:00 - Hedgewars
 20:00-21:00 - Xonotic
 
 Widzimy się w sobotę!

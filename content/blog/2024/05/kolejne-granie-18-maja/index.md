@@ -12,8 +12,8 @@ Głosować na pozostałe dwie gry możecie poprzez specjalny formularz dostępn
 
 Harmonogram przedstawia się następująco:
 
-17:00-18:30 – Hypersomnia  
-18:30-20:00 – Mindustry  
+17:00-18:30 – Hypersomnia
+18:30-20:00 – Mindustry
 20:00-21:00 – Hedgewars
 
 Widzimy się w sobotę!

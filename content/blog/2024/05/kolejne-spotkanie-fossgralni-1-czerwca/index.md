@@ -14,8 +14,8 @@ Głosować na pozostałe dwie gry możecie poprzez specjalny formularz dostępn
 
 Harmonogram przedstawia się następująco:
 
-17:00-18:30 – OpenArena  
-18:30-20:00 – Xonotic  
+17:00-18:30 – OpenArena
+18:30-20:00 – Xonotic
 20:00-21:00 – Mindustry
 
 Widzimy się w sobotę!
