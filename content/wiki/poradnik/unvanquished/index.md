@@ -23,7 +23,7 @@ Po uruchomieniu gry naciskamy klawisz **~** (nad Tabem) na klawiaturze, żeby ur
 
 {{< figure src="step-1.webp" alt="Krok 1" >}}
 
-W pole konsoli wpisujemy _connect graj.fossgralnia.pl_ i wciskamy **Enter** na klawiaturze.
+W pole konsoli wpisujemy _connect `graj.fossgralnia.pl` i wciskamy **Enter** na klawiaturze.
 
 {{< figure src="step-2.webp" alt="Krok 2" >}}
 
