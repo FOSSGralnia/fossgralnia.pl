@@ -5,6 +5,7 @@ title: 'Zapisy do turnieju Hypersomnia już otwarte'
 authors: [FOSSGralnia]
 tags:
   - ogloszenia
+  - turnieje
 ---
 
 Już od dzisiaj można zapisywać się do turnieju w grę Hypersomnia, który odbędzie się już w najbliższą **sobotę 21 września 2024** z okazji Software Freedom Day.
