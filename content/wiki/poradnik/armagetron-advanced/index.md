@@ -32,7 +32,7 @@ Strzałkami w dół przechodzimy do opcji **_Podlacz Do Serwera_** i zatwierdzam
 
 {{< figure src="step-3.webp" alt="Krok 3" >}}
 
-W pole **_Adres_** wpisujemy adres serwera **_graj.fossgralnia.pl_** (port zostawiamy domyślny: 4534), a następnie strzałkami przechodzimy do opcji **_Polacz Z Serwerem_**. Naciskamy Enter na klawiaturze.
+W pole **_Adres_** wpisujemy adres serwera `graj.fossgralnia.pl` (port zostawiamy domyślny: `4534`), a następnie strzałkami przechodzimy do opcji **_Polacz Z Serwerem_**. Naciskamy Enter na klawiaturze.
 
 {{< figure src="step-4.webp" alt="Krok 4" >}}
 

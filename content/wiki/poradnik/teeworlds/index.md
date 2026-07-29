@@ -21,6 +21,6 @@ Po uruchomieniu gry, należy kliknąć na opcję **_Graj_**.
 
 {{< figure src="step-1.webp" alt="Krok 1" >}}
 
-Uruchomi się lista serwerów. Tuż pod listą należy znaleźć sekcję **_Adres hosta_** i wpisać _graj.fossgralnia.pl_ (pkt. 1) a następnie kliknąć na przycisk **_Połącz_** (pkt. 2).
+Uruchomi się lista serwerów. Tuż pod listą należy znaleźć sekcję **_Adres hosta_** i wpisać `graj.fossgralnia.pl` (pkt. 1) a następnie kliknąć na przycisk **_Połącz_** (pkt. 2).
 
 {{< figure src="step-2.webp" alt="Krok 2" >}}

@@ -29,7 +29,7 @@ Na kolejnej stronie klikamy na przycisk **_Podaj adres_** pośrodku.
 
 {{< figure src="step-2.webp" alt="Krok 2" >}}
 
-W nowo otwartym okienku podajemy adres naszego serwera _**graj.fossgralnia.pl**_ (port zostawiamy domyślny), a następnie klikamy na przycisk **OK**.
+W nowo otwartym okienku podajemy adres naszego serwera `graj.fossgralnia.pl` (port zostawiamy domyślny), a następnie klikamy na przycisk **OK**.
 
 {{< figure src="step-3.webp" alt="Krok 3" >}}
 

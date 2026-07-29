@@ -33,7 +33,7 @@ Pojawi się lista serwerów publicznych. W celu dodania naszego serwera należy 
 
 {{< figure src="step-2.webp" alt="Krok 2" >}}
 
-Jako **_IP_** wpisujemy _graj.fossgralnia.pl_ i zatwierdzamy nasz wybór przyciskiem **_Ok_**.
+Jako **_IP_** wpisujemy `graj.fossgralnia.pl` i zatwierdzamy nasz wybór przyciskiem **_Ok_**.
 
 {{< figure src="step-3.webp" alt="Krok 3" >}}
 

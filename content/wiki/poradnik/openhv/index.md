@@ -27,7 +27,7 @@ Pojawi się okno z listą serwerów. Żeby połączyć się z serwerem FOSSGraln
 
 {{< figure src="step-2.webp" alt="Krok 2" >}}
 
-W nowo otwartym okienku jako adres serwera wpisujemy _**graj.fossgralnia.pl**_ a port zostawiamy domyślnie na **_1234_**. Dalej należy kliknąć przycisk **_Join_**.
+W nowo otwartym okienku jako adres serwera wpisujemy `graj.fossgralnia.pl` a port zostawiamy domyślnie na `1234`. Dalej należy kliknąć przycisk **_Join_**.
 
 {{< figure src="step-3.webp" alt="Krok 3" >}}
 

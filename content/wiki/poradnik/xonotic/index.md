@@ -25,7 +25,7 @@ Tuż po uruchomieniu gry, należy przejść do zakładki _"Tryb multiplayer"_.
 
 {{< figure src="step-1.webp" alt="Krok 1" >}}
 
-W pole _"Adres"_ (tuż pod listą serwerów), należy wpisać adres _**graj.fossgralnia.pl**_ i nacisnąć _"Dołącz!"_.
+W pole _"Adres"_ (tuż pod listą serwerów), należy wpisać adres `graj.fossgralnia.pl` i nacisnąć _"Dołącz!"_.
 
 {{< figure src="step-2.webp" alt="Krok 2" >}}
 
