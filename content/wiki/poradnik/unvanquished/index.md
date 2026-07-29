@@ -7,7 +7,7 @@ params:
     - "/images/games/unvanquished.webp"
 ---
 
-{{< figure src="/images/games/unvanquished.webp" alt="Gameplay Unvanquished" >}}
+{{< figure src="/images/games/unvanquished.webp" alt="Rozgrywka w Unvanquished" >}}
 
 **Unvanquished** to oparta o zmodyfikowany silnik Quake 3 Arena oraz Wolfensteina drużynowa pierwszoosobowa strzelanka, w której jedna drużyna wciela się w rolę insektopodobnych obcych, a druga w ludzi. Celem gry jest zniszczenie "bazy" przeciwnika.
 

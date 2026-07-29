@@ -6,7 +6,12 @@ tags:
   - ogloszenia
   - konferencje
   - offline
+params:
+  images:
+    - "conference-cover.webp"
 ---
+
+{{< figure src="conference-cover.webp" alt="Grafika wydarzenia z datą, organizatorem i rozgrywką z gry" >}}
 
 Witajcie drodzy FOSSGracze!
 

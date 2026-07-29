@@ -4,7 +4,12 @@ title: 'Rozgrywki w 0 A.D. już w piątek 23 maja'
 authors: [FOSSGralnia]
 tags:
   - ogloszenia
+params:
+  images:
+    - "/images/games/0ad.webp"
 ---
+
+{{< figure src="/images/games/0ad.webp" alt="Rozgrywka w 0 A.D." >}}
 
 Hej FOSSGracze! 👋
 

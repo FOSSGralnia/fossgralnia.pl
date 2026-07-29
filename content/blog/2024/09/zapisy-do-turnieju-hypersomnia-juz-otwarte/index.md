@@ -6,7 +6,12 @@ authors: [FOSSGralnia]
 tags:
   - ogloszenia
   - turnieje
+params:
+  images:
+    - "tournament-cover.webp"
 ---
+
+{{< figure src="tournament-cover.webp" alt="Grafika turniejowa z datą, organizatorem i rozgrywką z gry" >}}
 
 Już od dzisiaj można zapisywać się do turnieju w grę Hypersomnia, który odbędzie się już w najbliższą **sobotę 21 września 2024** z okazji Software Freedom Day.
 

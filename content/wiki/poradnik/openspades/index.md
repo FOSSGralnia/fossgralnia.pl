@@ -7,7 +7,7 @@ params:
     - "/images/games/openspades.webp"
 ---
 
-{{< figure src="/images/games/openspades.webp" alt="Gameplay OpenSpades" >}}
+{{< figure src="/images/games/openspades.webp" alt="Rozgrywka w OpenSpades" >}}
 
 OpenSpades to otwarta implementacja nieistniejącej już komercyjnej gry Ace of Spades, w której wcielimy się w żołnierzy walczących o dominację nad terenem. Gra oferuje różne tryby, od klasycznych death matchy, aż po klasyczny tryb ze zdobywaniem flag.
 

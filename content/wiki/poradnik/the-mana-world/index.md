@@ -7,7 +7,7 @@ params:
     - "/images/games/the-mana-world.webp"
 ---
 
-{{< figure src="/images/games/the-mana-world.webp" alt="Gameplay The Mana World" >}}
+{{< figure src="/images/games/the-mana-world.webp" alt="Rozgrywka w The Mana World" >}}
 
 The Mana World to otwartoźródłowa gra zaliczana do gatunku klasycznych MMORPG z grafiką 2D. W grze wcielamy się w stworzoną przez nas postać, która trafia do świata fantasy pełnego fantastycznych stworzeń, skarbów oraz, co najważniejsze, innych graczy. Wspólnie z innymi graczami przyjdzie nam przemierzać ten ogromny świat, wbijając po drodze co raz to kolejne poziomy.
 

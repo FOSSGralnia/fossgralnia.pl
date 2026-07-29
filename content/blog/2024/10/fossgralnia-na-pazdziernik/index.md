@@ -4,7 +4,12 @@ title: 'FOSSGralnia na październik'
 authors: [FOSSGralnia]
 tags:
   - ogloszenia
+params:
+  images:
+    - "halloween-cover.webp"
 ---
+
+{{< figure src="halloween-cover.webp" alt="Grafika wydarzenia z datą, organizatorem i rozgrywką z gry" >}}
 
 Witajcie FOSSGracze!
 

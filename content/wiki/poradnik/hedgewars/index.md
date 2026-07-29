@@ -7,7 +7,7 @@ params:
     - "/images/games/hedgewars.webp"
 ---
 
-{{< figure src="/images/games/hedgewars.webp" alt="Gameplay Hedgewars" >}}
+{{< figure src="/images/games/hedgewars.webp" alt="Rozgrywka w Hedgewars" >}}
 
 Hedgewars to otwarta alternatywa do popularnej serii Worms, będącej turową strategią, w której przyjdzie nam pokonywać przeciwną drużynę jeży przy pomocy przeróżnego dziwacznego arsenału, od klasycznej bazooki, aż po... tort urodzinowy na nóżkach.
 

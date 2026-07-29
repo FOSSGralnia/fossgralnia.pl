@@ -7,7 +7,7 @@ params:
     - "/images/games/supertuxkart.webp"
 ---
 
-{{< figure src="/images/games/supertuxkart.webp" alt="Gameplay SuperTuxKart" >}}
+{{< figure src="/images/games/supertuxkart.webp" alt="Rozgrywka w SuperTuxKart" >}}
 
 SuperTuxKart to kreskówkowa gra wyścigowa należąca do gatunku kart racerów, czyli wyścigów na kartach. Staramy się dojechać do mety jako pierwsi, korzystając przy tym z różnych pułapek mających czasowo spowolnić naszych rywali.
 
