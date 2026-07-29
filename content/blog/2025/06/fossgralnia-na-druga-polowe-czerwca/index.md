@@ -1,6 +1,6 @@
 ---
 date: "2025-06-10T19:48:16+02:00"
-title: 'FOSSGralnia na drugą połowę czerwca 2025'
+title: 'FOSSGralnia na drugą połowę czerwca'
 authors: [FOSSGralnia]
 tags:
   - ogloszenia

@@ -1,6 +1,6 @@
 ---
 date: "2025-02-08T13:25:15+02:00"
-title: 'FOSSGralnia na luty 2025'
+title: 'FOSSGralnia na luty'
 authors: [FOSSGralnia]
 tags:
   - ogloszenia

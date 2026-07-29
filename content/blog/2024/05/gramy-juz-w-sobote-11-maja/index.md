@@ -1,7 +1,7 @@
 ---
 date: "2024-05-06T20:08:35+02:00"
 lastmod: "2024-05-10T20:08:35+02:00"
-title: 'Gramy już w sobotę, 11 maja 2024'
+title: 'Gramy już w sobotę, 11 maja'
 authors: [FOSSGralnia]
 tags:
   - ogloszenia

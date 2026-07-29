@@ -1,6 +1,6 @@
 ---
 date: "2024-10-06T13:01:25+02:00"
-title: 'FOSSGralnia na październik 2024'
+title: 'FOSSGralnia na październik'
 authors: [FOSSGralnia]
 tags:
   - ogloszenia

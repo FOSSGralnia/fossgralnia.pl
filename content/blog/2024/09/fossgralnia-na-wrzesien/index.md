@@ -1,6 +1,6 @@
 ---
 date: "2024-09-01T20:07:34+02:00"
-title: 'FOSSGralnia na wrzesień 2024'
+title: 'FOSSGralnia na wrzesień'
 authors: [FOSSGralnia]
 tags:
   - ogloszenia

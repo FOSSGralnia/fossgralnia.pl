@@ -1,6 +1,6 @@
 ---
 date: "2025-08-09T11:53:37+02:00"
-title: 'FOSSGralnia na sierpień 2025'
+title: 'FOSSGralnia na sierpień'
 authors: [FOSSGralnia]
 tags:
   - ogloszenia

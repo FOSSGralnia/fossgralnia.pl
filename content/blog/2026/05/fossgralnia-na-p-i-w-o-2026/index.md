@@ -4,6 +4,8 @@ title: 'FOSSGralnia na P-I-W-O 2026'
 authors: [FOSSGralnia]
 tags:
   - ogloszenia
+  - konferencje
+  - offline
 ---
 
 Witajcie drodzy FOSSGracze!

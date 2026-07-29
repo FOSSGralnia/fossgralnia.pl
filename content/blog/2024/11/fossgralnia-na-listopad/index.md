@@ -1,6 +1,6 @@
 ---
 date: "2024-11-16T19:13:22+02:00"
-title: 'FOSSGralnia na listopad 2024'
+title: 'FOSSGralnia na listopad'
 authors: [FOSSGralnia]
 tags:
   - ogloszenia
