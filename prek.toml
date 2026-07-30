@@ -20,3 +20,10 @@ hooks = [
   { id = "check-toml" },
   { id = "check-yaml" },
 ]
+
+[[repos]]
+repo = "https://code.forgejo.org/forgejo/runner"
+rev = "4140a19a2e1d1d865bbe5b9e7ee13e00c8c5f6a9"  # frozen: v12.13.2
+hooks = [
+  { id = "forgejo-runner-validate" },
+]
