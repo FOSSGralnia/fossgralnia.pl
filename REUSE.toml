@@ -20,10 +20,13 @@ path = [
   "mise.toml",
   "prek.toml",
   "README.md",
+  ".forgejo/workflows/pages.yml",
   ".vscode/extensions.json",
   ".vscode/settings.json",
+  "assets/css/custom.css",
   "archetypes/default.md",
-  "i18n/pl.yml"
+  "i18n/pl.yml",
+  "layouts/_partials/custom/footer.html"
 ]
 precedence = "override"
 SPDX-FileCopyrightText = "2026 Michał Korczak <git@omikor.in>"
