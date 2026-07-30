@@ -54,5 +54,5 @@ jobs:
         with:
           site: https://fossgralnia.pl/
           server: codeberg.page
-          token: ${{ forge.token }}
+          token: ${{ forgejo.token }}
           source: public/
