@@ -5,5 +5,6 @@ lockfile = true
 minimum_release_age = "7d"
 
 [tools]
+go = "latest"
 hugo = "latest"
 prek = "latest"
