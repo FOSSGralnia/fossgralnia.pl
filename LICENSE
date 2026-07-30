@@ -1,0 +1,17 @@
+# Licensing
+
+This project follows the REUSE Specification (<https://reuse.software/>).
+
+Different parts of this repository are licensed under different terms:
+
+- **Source code & configuration**: Licensed under the European Union Public License v1.2 (EUPL-1.2).
+- **Website content & images**: Licensed under Creative Commons Attribution 4.0 International (CC-BY-4.0).
+- **Brand assets & favicons**: Copyright (C) Ania "NekoTerrorist" — All Rights Reserved.
+
+The precise copyright and license status for every individual file in this repository is defined in `REUSE.toml` or within individual file headers.
+
+Full license texts can be found in the `LICENSES/` directory:
+
+- `LICENSES/EUPL-1.2.txt`
+- `LICENSES/CC-BY-4.0.txt`
+- `LICENSES/LicenseRef-AllRightsReserved.txt`

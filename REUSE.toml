@@ -1,0 +1,69 @@
+# SPDX-FileCopyrightText: 2026 Michał Korczak <git@omikor.in>
+#
+# SPDX-License-Identifier: EUPL-1.2
+
+version = 1
+
+SPDX-PackageName = "fossgralnia.pl"
+SPDX-PackageSupplier = "Person: Michał Korczak <git@omikor.in>"
+SPDX-PackageDownloadLocation = "https://codeberg.org/FOSSGralnia/fossgralnia.pl"
+
+# source code
+[[annotations]]
+path = [
+  ".gitattributes",
+  ".gitignore",
+  "go.mod",
+  "go.sum",
+  "hugo.yaml",
+  "mise.lock",
+  "mise.toml",
+  "prek.toml",
+  "README.md",
+  ".vscode/extensions.json",
+  ".vscode/settings.json",
+  "archetypes/default.md",
+  "i18n/pl.yml"
+]
+precedence = "override"
+SPDX-FileCopyrightText = "2026 Michał Korczak <git@omikor.in>"
+SPDX-License-Identifier = "EUPL-1.2"
+
+## auto-generated files
+[[annotations]]
+path = [
+  "go.sum",
+  "mise.lock",
+]
+precedence = "override"
+SPDX-FileCopyrightText = "2026 Michał Korczak <git@omikor.in>"
+SPDX-License-Identifier = "EUPL-1.2"
+
+# content dir
+## local assets
+[[annotations]]
+path = ["content/**/*.md", "content/**/*.webp", "content/**/*.pdf"]
+precedence = "override"
+SPDX-FileCopyrightText = "2024-2026 FOSSGralnia"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+# static dir
+## brand assets
+[[annotations]]
+path = ["static/*", "static/images/brand/**"]
+precedence = "override"
+SPDX-FileCopyrightText = "2024-2026 Ania \"NekoTerrorist\""
+SPDX-License-Identifier = "LicenseRef-AllRightsReserved"
+
+[[annotations]]
+path = "static/site.webmanifest"
+precedence = "override"
+SPDX-FileCopyrightText = "2026 Michał Korczak <git@omikor.in>"
+SPDX-License-Identifier = "EUPL-1.2"
+
+## other images
+[[annotations]]
+path = ["static/images/*", "static/images/games/**"]
+precedence = "override"
+SPDX-FileCopyrightText = "2024-2026 FOSSGralnia"
+SPDX-License-Identifier = "CC-BY-4.0"

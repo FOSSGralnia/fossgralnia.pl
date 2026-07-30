@@ -60,6 +60,11 @@ params:
     default: system
     displayToggle: false
 
+  footer:
+    enable: true
+    displayPoweredBy: true
+    displayCopyright: true
+
   displayUpdatedDate: true
 
   blog:

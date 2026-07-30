@@ -1,0 +1,10 @@
+/* fix missing hextra (not compiled) styles */
+@media (min-width: 48rem) {
+  .hx\:md\:text-left {
+    text-align: left;
+  }
+}
+
+.hx\:text-primary-600 {
+  color: var(--hx-color-primary-600);
+}
