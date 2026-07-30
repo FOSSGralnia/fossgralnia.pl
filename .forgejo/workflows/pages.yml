@@ -62,3 +62,11 @@ jobs:
           server: codeberg.page
           token: ${{ forgejo.token }}
           source: public/
+
+      - name: Deploy for www subdomain
+        uses: https://codeberg.org/git-pages/action@2b24bbb7ff943d3c8fe1df91326adec66daea6dd # v2.2.0
+        with:
+          site: https://www.fossgralnia.pl/
+          server: codeberg.page
+          token: ${{ forgejo.token }}
+          source: public/
