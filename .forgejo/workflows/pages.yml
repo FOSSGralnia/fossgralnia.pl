@@ -50,7 +50,7 @@ jobs:
           hugo --gc --minify
 
       - name: Deploy using git-pages
-        uses: https://codeberg.org/git-pages/action@v2
+        uses: https://codeberg.org/git-pages/action@2b24bbb7ff943d3c8fe1df91326adec66daea6dd # v2.2.0
         with:
           site: https://fossgralnia.pl/
           server: codeberg.page
