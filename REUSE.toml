@@ -30,6 +30,8 @@ path = [
   "layouts/_partials/custom/footer.html",
   "static/_redirects",
   "static/site.webmanifest",
+  "static/admin/config.yml",
+  "static/admin/index.html",
 ]
 precedence = "override"
 SPDX-FileCopyrightText = "2026 Michał Korczak <git@omikor.in>"
@@ -40,6 +42,16 @@ SPDX-License-Identifier = "EUPL-1.2"
 path = [
   "go.sum",
   "mise.lock",
+]
+precedence = "override"
+SPDX-FileCopyrightText = "2026 Michał Korczak <git@omikor.in>"
+SPDX-License-Identifier = "EUPL-1.2"
+
+## data files
+[[annotations]]
+path = [
+  "data/authors.yml",
+  "data/tags.yml",
 ]
 precedence = "override"
 SPDX-FileCopyrightText = "2026 Michał Korczak <git@omikor.in>"

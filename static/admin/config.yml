@@ -1,0 +1,199 @@
+# yaml-language-server: $schema=https://unpkg.com/@sveltia/cms/schema/sveltia-cms.json
+
+backend:
+  name: gitea
+  repo: FOSSGralnia/fossgralnia.pl
+  base_url: https://codeberg.org
+  api_root: https://codeberg.org/api/v1
+
+media_folder: /static/uploads
+public_folder: /uploads
+
+asset_collections:
+  - name: brand
+    label: Brand
+    icon: brand_family
+    media_folder: /static/uploads/brand
+    public_folder: /uploads/brand
+
+  - name: documents
+    label: Documents
+    icon: description
+    media_folder: /static/uploads/documents
+    public_folder: /uploads/documents
+
+  - name: games
+    label: Games
+    icon: sports_esports
+    media_folder: /static/uploads/games
+    public_folder: /uploads/games
+
+  - name: images
+    label: Images
+    icon: image
+    media_folder: /static/uploads/images
+    public_folder: /uploads/images
+
+slug:
+  encoding: ascii
+  clean_accents: true
+
+collections:
+  - name: data
+    label: Data
+    icon: database
+    files:
+      - name: authors
+        label: Authors
+        icon: person
+        file: data/authors.yml
+        fields:
+          - name: authors
+            label: Authors
+            widget: list
+            fields:
+              - name: name
+                label: name
+                widget: string
+
+      - name: tags
+        label: Tags
+        icon: tag
+        file: data/tags.yml
+        fields:
+          - name: tags
+            label: Tags
+            widget: list
+            fields:
+              - name: name
+                label: name
+                widget: string
+
+  - name: posts
+    label: Blog Posts
+    label_singular: Post
+    icon: post
+    folder: /content/blog
+    path: "{{year}}/{{month}}/{{slug}}/index"
+    preview_path: "/blog/{{year}}/{{month}}/{{slug}}"
+    preview_path_date_field: date
+    media_folder: ""
+    public_folder: ""
+    summary: "{{draft | ternary('(draft)', '')}} _{{date}}_ - **{{title}}**"
+    thumbnail: params.images.*
+    fields:
+      - {
+          name: date,
+          label: Created at,
+          readonly: true,
+          widget: datetime,
+          default: "{{now}}",
+          output_utc: utc,
+        }
+      - {
+          name: lastmod,
+          label: Modified at,
+          widget: datetime,
+          hint: "Set current date before saving this post",
+          default: "{{now}}",
+          output_utc: utc,
+        }
+      - {
+          name: title,
+          label: Title,
+          hint: "The title of the blog post",
+          default: "Untitled Post",
+        }
+      - {
+          name: draft,
+          label: Draft,
+          required: false,
+          preview: false,
+          widget: boolean,
+          hint: "Uncheck when post should be published",
+          default: true,
+        }
+      - {
+          name: authors,
+          label: Authors,
+          widget: relation,
+          hint: "Select between 1 and 5 authors",
+          collection: data,
+          file: authors,
+          multiple: true,
+          min: 1,
+          max: 5,
+          value_field: "{{authors.*.name}}",
+          display_fields: ["{{authors.*.name}}"],
+          search_fields: ["{{authors.*.name}}"],
+        }
+      - {
+          name: tags,
+          label: Tags,
+          required: false,
+          widget: relation,
+          hint: "Select between 1 and 5 optional tags",
+          collection: data,
+          file: tags,
+          multiple: true,
+          min: 1,
+          max: 5,
+          value_field: "{{tags.*.name}}",
+          display_fields: ["{{tags.*.name}}"],
+          search_fields: ["{{tags.*.name}}"],
+        }
+      - {
+          name: params,
+          label: Parameters,
+          preview: false,
+          widget: object,
+          fields:
+            [
+              {
+                name: images,
+                label: Cover images,
+                label_singular: Cover image,
+                required: false,
+                widget: list,
+                hint: "The optional cover for Open Graph image",
+                max: 1,
+                thumbnail: "cover",
+                field: { name: cover, label: Cover image, widget: image },
+              },
+            ],
+        }
+      - { name: body, label: Body, widget: richtext }
+
+    sortable_fields:
+      fields: [date, title]
+      default:
+        field: date
+        direction: descending
+
+    view_filters:
+      filters:
+        - name: drafts
+          label: Drafts
+          field: draft
+          pattern: true
+
+    view_groups:
+      groups:
+        - name: year
+          label: Year
+          field: date
+          pattern: '\d{4}'
+      default: year
+
+    index_file:
+      label: Podstrona Blog
+      fields:
+        - { name: title, label: Title, hint: "The title of the blog post" }
+        - {
+            name: draft,
+            label: Draft,
+            required: false,
+            widget: boolean,
+            hint: "Uncheck when post should be published",
+          }
+        - { name: body, label: Body, required: false, widget: richtext }
