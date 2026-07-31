@@ -7,8 +7,26 @@ backend:
   base_url: https://codeberg.org
   api_root: https://codeberg.org/api/v1
 
+site_url: https://fossgralnia.pl
+
+logo:
+  src: /uploads/brand/logo.svg
+  show_in_header: false
+
 media_folder: /static/uploads
 public_folder: /uploads
+
+media_libraries:
+  default:
+    config:
+      max_file_size: 1024000
+      slugify_filename: true
+      transformations:
+        raster_image: # original format
+          format: webp # new format
+          quality: 70
+        svg:
+          optimize: true
 
 asset_collections:
   - name: brand
