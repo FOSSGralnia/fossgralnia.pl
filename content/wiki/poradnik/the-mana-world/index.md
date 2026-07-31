@@ -1,6 +1,8 @@
 ---
 date: '2026-07-28T04:36:35+02:00'
+lastmod: '2026-07-28T04:36:35+02:00'
 title: 'The Mana World'
+draft: false
 weight: 11
 params:
   images:

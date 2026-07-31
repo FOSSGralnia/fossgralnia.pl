@@ -1,7 +1,10 @@
 ---
-date: "2025-08-09T11:53:37+02:00"
-title: 'FOSSGralnia na sierpień'
-authors: [FOSSGralnia]
+date: 2025-08-09T09:53:00Z
+lastmod: 2025-08-09T09:53:00Z
+title: FOSSGralnia na sierpień
+draft: false
+authors:
+  - FOSSGralnia
 tags:
   - ogloszenia
 ---

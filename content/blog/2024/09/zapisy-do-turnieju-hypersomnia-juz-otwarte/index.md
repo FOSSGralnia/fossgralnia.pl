@@ -1,14 +1,16 @@
 ---
-date: "2024-09-15T09:21:37+02:00"
-lastmod: "2024-09-19T09:21:37+02:00"
-title: 'Zapisy do turnieju Hypersomnia już otwarte'
-authors: [FOSSGralnia]
+date: 2024-09-15T07:21:00Z
+lastmod: 2024-09-19T07:21:00Z
+title: Zapisy do turnieju Hypersomnia już otwarte
+draft: false
+authors:
+  - FOSSGralnia
 tags:
   - ogloszenia
   - turnieje
 params:
   images:
-    - "tournament-cover.webp"
+    - tournament-cover.webp
 ---
 
 {{< figure src="tournament-cover.webp" alt="Grafika turniejowa z datą, organizatorem i rozgrywką z gry" >}}
@@ -17,7 +19,7 @@ Już od dzisiaj można zapisywać się do turnieju w grę Hypersomnia, który od
 
 W ramach przypomnienia: turniej będzie trwał od godziny **17.00** i będzie rozgrywany w dwuosobowych drużynach. W przypadku jeżeli macie skompletowaną drużynę, możecie ją wpisać. Jeśli nie, możecie zapisać się pojedynczo i z osób zapisanych w ten sposób zostaną utworzone drużyny. Przewidywane są atrakcyjne nagrody w postaci koszulek FOSSGralnii, jak również zwiększenia limitu chmury NCH (dzięki życzliwości Fundacji Technologie dla Ludzi) do 100 GB.
 
-**Formularz do zapisów znajduje się [tutaj](https://nch.pl/apps/forms/s/eaffsejNZkBS8bDXy5EYaJTG).**
+**Formularz do zapisów znajduje się** [tutaj](https://nch.pl/apps/forms/s/eaffsejNZkBS8bDXy5EYaJTG).
 
 Poniżej znajdziecie pełen regulamin turnieju.
 

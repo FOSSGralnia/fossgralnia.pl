@@ -1,7 +1,10 @@
 ---
-date: "2024-05-29T19:48:05+02:00"
-title: 'Kolejne spotkanie FOSSGralni - 1 czerwca'
-authors: [FOSSGralnia]
+date: 2024-05-29T17:48:00Z
+lastmod: 2024-05-29T17:48:00Z
+title: Kolejne spotkanie FOSSGralni - 1 czerwca
+draft: false
+authors:
+  - FOSSGralnia
 tags:
   - ogloszenia
 ---

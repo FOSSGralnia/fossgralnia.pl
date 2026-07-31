@@ -1,6 +1,8 @@
 ---
 date: '2026-07-28T04:35:09+02:00'
+lastmod: '2026-07-28T04:35:09+02:00'
 title: 'Hedgewars'
+draft: false
 weight: 2
 params:
   images:

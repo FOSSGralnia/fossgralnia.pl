@@ -1,6 +1,8 @@
 ---
 date: '2026-07-28T04:35:59+02:00'
+lastmod: '2026-07-28T04:35:59+02:00'
 title: 'OpenSpades'
+draft: false
 weight: 6
 params:
   images:

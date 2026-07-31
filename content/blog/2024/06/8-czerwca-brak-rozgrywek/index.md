@@ -1,7 +1,10 @@
 ---
-date: "2024-06-07T16:48:42+02:00"
-title: '8 czerwca — brak rozgrywek'
-authors: [FOSSGralnia]
+date: 2024-06-07T14:48:00Z
+lastmod: 2024-06-07T14:48:00Z
+title: 8 czerwca — brak rozgrywek
+draft: false
+authors:
+  - FOSSGralnia
 tags:
   - ogloszenia
 ---

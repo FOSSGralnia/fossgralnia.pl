@@ -1,8 +1,10 @@
 ---
-date: "2024-05-06T20:08:35+02:00"
-lastmod: "2024-05-10T20:08:35+02:00"
-title: 'Gramy już w sobotę, 11 maja'
-authors: [FOSSGralnia]
+date: 2024-05-06T18:08:00Z
+lastmod: 2024-05-10T18:08:00Z
+title: Gramy już w sobotę, 11 maja
+draft: false
+authors:
+  - FOSSGralnia
 tags:
   - ogloszenia
   - mindustry

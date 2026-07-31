@@ -1,12 +1,15 @@
 ---
-date: "2025-05-18T16:08:53+02:00"
-title: 'Rozgrywki w 0 A.D. już w piątek 23 maja'
-authors: [FOSSGralnia]
+date: 2025-05-18T14:08:00Z
+lastmod: 2025-05-18T14:08:00Z
+title: Rozgrywki w 0 A.D. już w piątek 23 maja
+draft: false
+authors:
+  - FOSSGralnia
 tags:
   - ogloszenia
 params:
   images:
-    - "/uploads/games/0ad.webp"
+    - /uploads/games/0ad.webp
 ---
 
 {{< figure src="/uploads/games/0ad.webp" alt="Rozgrywka w 0 A.D." >}}

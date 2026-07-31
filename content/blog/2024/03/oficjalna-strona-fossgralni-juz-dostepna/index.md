@@ -1,7 +1,10 @@
 ---
-date: "2024-03-21T23:30:30+02:00"
-title: 'Oficjalna strona FOSSGralni już dostępna'
-authors: [FOSSGralnia]
+date: 2024-03-21T21:30:00Z
+lastmod: 2024-03-21T21:30:00Z
+title: Oficjalna strona FOSSGralni już dostępna
+draft: false
+authors:
+  - FOSSGralnia
 tags:
   - ogloszenia
 ---

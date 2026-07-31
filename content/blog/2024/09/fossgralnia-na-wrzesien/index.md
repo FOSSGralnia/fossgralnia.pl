@@ -1,7 +1,10 @@
 ---
-date: "2024-09-01T20:07:34+02:00"
-title: 'FOSSGralnia na wrzesień'
-authors: [FOSSGralnia]
+date: 2024-09-01T18:07:00Z
+lastmod: 2024-09-01T18:07:00Z
+title: FOSSGralnia na wrzesień
+draft: false
+authors:
+  - FOSSGralnia
 tags:
   - ogloszenia
 ---
@@ -41,4 +44,6 @@ Więcej szczegółów jak również formularz do zapisów podamy już wkrótce. 
 **Dzień:** 28 września 2024, g. 14.00-21.30
 **Organizator:** Szkodnix
 
-Ostatnia sobota miesiąca będzie tradycyjnie naszym dniem, w którym będziemy organizować dłuższe posiedzenia w formule onFOSS'owej. Spotykamy się od 14.00 i gramy we wcześniej ogłoszone tytuły. Między graniem będą oczywiście przewidziane przerwy. Lista gier zostanie ogłoszona też wkrótce. _**AKTUALIZACJA: spotkanie odwołane z powodu nieobecności organizatora.**_
+Ostatnia sobota miesiąca będzie tradycyjnie naszym dniem, w którym będziemy organizować dłuższe posiedzenia w formule onFOSS'owej. Spotykamy się od 14.00 i gramy we wcześniej ogłoszone tytuły. Między graniem będą oczywiście przewidziane przerwy. Lista gier zostanie ogłoszona też wkrótce.
+
+**AKTUALIZACJA: spotkanie odwołane z powodu nieobecności organizatora.**

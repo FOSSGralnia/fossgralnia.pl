@@ -1,7 +1,10 @@
 ---
-date: "2024-12-15T11:34:23+02:00"
-title: 'FOSSGralnia na grudzień'
-authors: [FOSSGralnia]
+date: 2024-12-15T09:34:00Z
+lastmod: 2024-12-15T09:34:00Z
+title: FOSSGralnia na grudzień
+draft: false
+authors:
+  - FOSSGralnia
 tags:
   - ogloszenia
 ---
@@ -24,6 +27,6 @@ Nie lada gratka czeka miłośników turowych strategii. W ramach kolejnych naszy
 
 Koniec świąt to brak wymówek, by nie pograć! Zapraszamy serdecznie na spotkanie w sobotę wieczorem, by zakończyć ten rok z przytupem. Plany co do gier będą ogłoszone bliżej wydarzenia. Standardowo pogramy sobie przy gorącej czekoladzie\*.
 
-_\\* czekolada niezałączona do gier._
+_\* czekolada niezałączona do gier._
 
 **AKTUALIZACJA 28.12.2024**. Ponownie głównemu organizatorowi coś wypadło. Spotkamy się w styczniu!

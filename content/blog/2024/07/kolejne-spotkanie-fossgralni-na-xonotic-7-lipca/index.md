@@ -1,7 +1,10 @@
 ---
-date: "2024-07-02T18:54:16+02:00"
-title: 'Kolejne spotkanie FOSSGralni na Xonotic – 7 lipca'
-authors: [FOSSGralnia]
+date: 2024-07-02T16:54:00Z
+lastmod: 2024-07-02T16:54:00Z
+title: Kolejne spotkanie FOSSGralni na Xonotic – 7 lipca
+draft: false
+authors:
+  - FOSSGralnia
 tags:
   - ogloszenia
 ---

@@ -1,6 +1,8 @@
 ---
 date: '2026-07-28T04:35:37+02:00'
+lastmod: '2026-07-28T04:35:37+02:00'
 title: 'Mumble 🎧'
+draft: false
 weight: 4
 ---
 

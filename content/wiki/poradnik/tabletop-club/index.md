@@ -1,6 +1,8 @@
 ---
 date: '2026-07-28T04:36:22+02:00'
+lastmod: '2026-07-28T04:36:22+02:00'
 title: 'Tabletop Club'
+draft: false
 weight: 9
 params:
   images:

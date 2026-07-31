@@ -1,6 +1,8 @@
 ---
 date: '2026-07-28T04:35:15+02:00'
+lastmod: '2026-07-28T04:35:15+02:00'
 title: 'Mindustry'
+draft: false
 weight: 3
 params:
   images:

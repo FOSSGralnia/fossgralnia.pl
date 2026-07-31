@@ -1,7 +1,10 @@
 ---
-date: "2025-02-08T13:25:15+02:00"
-title: 'FOSSGralnia na luty'
-authors: [FOSSGralnia]
+date: 2025-02-08T11:25:00Z
+lastmod: 2025-02-08T11:25:00Z
+title: FOSSGralnia na luty
+draft: false
+authors:
+  - FOSSGralnia
 tags:
   - ogloszenia
 ---

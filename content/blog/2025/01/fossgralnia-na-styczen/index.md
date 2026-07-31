@@ -1,7 +1,10 @@
 ---
-date: "2025-01-05T14:29:51+02:00"
-title: 'FOSSGralnia na styczeń'
-authors: [FOSSGralnia]
+date: 2025-01-05T12:29:00Z
+lastmod: 2025-01-05T12:29:00Z
+title: FOSSGralnia na styczeń
+draft: false
+authors:
+  - FOSSGralnia
 tags:
   - ogloszenia
 ---

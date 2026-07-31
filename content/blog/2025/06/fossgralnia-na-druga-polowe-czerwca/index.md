@@ -1,7 +1,10 @@
 ---
-date: "2025-06-10T19:48:16+02:00"
-title: 'FOSSGralnia na drugą połowę czerwca'
-authors: [FOSSGralnia]
+date: 2025-06-10T17:48:00Z
+lastmod: 2025-06-10T17:48:00Z
+title: FOSSGralnia na drugą połowę czerwca
+draft: false
+authors:
+  - FOSSGralnia
 tags:
   - ogloszenia
   - onfoss
@@ -32,6 +35,6 @@ Podobno ktoś był zainteresowany 0 A.D. I my jesteśmy! Zapraszam na kilka part
 
 We wtorek 24 czerwca poćwiczymy jako FOSSGralnia do zbliżającego się turnieju w OpenHV, który odbędzie się w sobotę w tym samym tygodniu. Przy okazji sprawdzimy, jak po tych kilku latach zmian wygląda obecnie gra po premierze najnowszej wersji stabilnej. Zapraszamy też osoby nowe, które chciałyby poznać podstawy rozgrywki.
 
-* * *
+\* \* \*
 
 Przypominamy również, że **28 czerwca** nasi przyjaciele z **onFOSS** organizują kolejną edycję wydarzenia online, gdzie przez całą sobotę będziemy grać w przeróżne gry FOSS. Plan rozgrywek dostępny na ich stronie: [https://onfoss.org/schedule.html](https://onfoss.org/schedule.html)

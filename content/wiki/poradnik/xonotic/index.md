@@ -1,6 +1,8 @@
 ---
 date: '2026-07-28T04:36:52+02:00'
+lastmod: '2026-07-28T04:36:52+02:00'
 title: 'Xonotic'
+draft: false
 weight: 13
 params:
   images:

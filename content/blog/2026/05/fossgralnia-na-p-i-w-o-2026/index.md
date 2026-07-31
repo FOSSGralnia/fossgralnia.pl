@@ -1,7 +1,10 @@
 ---
-date: "2026-05-16T23:11:36+02:00"
-title: 'FOSSGralnia na P-I-W-O 2026'
-authors: [FOSSGralnia]
+date: 2026-05-16T21:11:00Z
+lastmod: 2026-05-16T21:11:00Z
+title: FOSSGralnia na P-I-W-O 2026
+draft: false
+authors:
+  - FOSSGralnia
 tags:
   - ogloszenia
   - konferencje
@@ -42,6 +45,6 @@ I w tym roku będziecie mieli możliwość sprawdzić się w turnieju organizowa
 
 Doskonale wiemy, że po całym dniu konferencji zdecydowana większość z Was będzie padnięta. Dlatego na sam koniec dnia proponujemy Wam już zdecydowanie o wiele luźniejszy turniej. Będą to Hedgewarsy, czyli otwarty odpowiednik kultowych Wormsów. Zagramy klasycznie: jeden lub dwa komputerki (zależnie od uczestników) i tradycyjna rozgrywka w trybie gorącego krzesła.
 
-* * *
+\* \* \*
 
 Oczywiście poza samymi turniejami, pozostałe komputerki będą do Waszej dyspozycji. Dajcie znać, z kim się widzimy.

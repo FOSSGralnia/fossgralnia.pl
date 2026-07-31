@@ -1,7 +1,10 @@
 ---
-date: "2024-06-09T18:33:47+02:00"
-title: 'Kolejne spotkanie FOSSGralni – 15 czerwca'
-authors: [FOSSGralnia]
+date: 2024-06-09T16:33:00Z
+lastmod: 2024-06-09T16:33:00Z
+title: Kolejne spotkanie FOSSGralni – 15 czerwca
+draft: false
+authors:
+  - FOSSGralnia
 tags:
   - ogloszenia
 ---

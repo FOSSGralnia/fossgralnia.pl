@@ -1,7 +1,10 @@
 ---
-date: "2024-11-16T19:13:22+02:00"
-title: 'FOSSGralnia na listopad'
-authors: [FOSSGralnia]
+date: 2024-11-16T17:13:00Z
+lastmod: 2024-11-16T17:13:00Z
+title: FOSSGralnia na listopad
+draft: false
+authors:
+  - FOSSGralnia
 tags:
   - ogloszenia
 ---

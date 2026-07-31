@@ -1,7 +1,10 @@
 ---
-date: "2025-04-07T20:16:49+02:00"
-title: 'FOSSGralnia na kwiecień'
-authors: [FOSSGralnia]
+date: 2025-04-07T18:16:00Z
+lastmod: 2025-04-07T18:16:00Z
+title: FOSSGralnia na kwiecień
+draft: false
+authors:
+  - FOSSGralnia
 tags:
   - ogloszenia
 ---
@@ -23,4 +26,4 @@ Piątek, piąteczek, piątunio. Wiekszość z nas będzie już po pracy. Nie ma 
 **Organizator:** Szkodnix
 
 Chociaż z jajami głównie kojarzy nam się OpenHV, rozgrywki planujemy z okazji nowej premiery. W międzyczasie zapraszamy Was na alternatywny punkt programu! Już w sobotę 19 kwietnia (między świętami) zapraszamy was do wspólnego wypróbowania tytułu, którego jeszcze nie ograliśmy w ramach naszych spotkań. Będzie to Unvanquished, czyli interesująca strzelanka w formule walki drużynowej ludzi z obcymi. Szczegóły co do serwera jak i możliwości pobrania gry pojawią się wkrótce na naszej stronie.
-_**UWAGA:** gra zawiera potencjalne triggery w postaci obcych, których niektóre formy mogą przypominać pająki lub insekty. Osoby z arachnofobią: czujcie się ostrzeżone._
+**UWAGA:** gra zawiera potencjalne triggery w postaci obcych, których niektóre formy mogą przypominać pająki lub insekty. Osoby z arachnofobią: czujcie się ostrzeżone.

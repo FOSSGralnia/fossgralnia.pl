@@ -1,7 +1,10 @@
 ---
-date: "2024-05-14T17:15:36+02:00"
-title: 'Kolejne granie - 18 maja'
-authors: [FOSSGralnia]
+date: 2024-05-14T15:15:00Z
+lastmod: 2024-05-14T15:15:00Z
+title: Kolejne granie - 18 maja
+draft: false
+authors:
+  - FOSSGralnia
 tags:
   - ogloszenia
 ---

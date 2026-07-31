@@ -1,12 +1,15 @@
 ---
-date: "2024-10-06T13:01:25+02:00"
-title: 'FOSSGralnia na październik'
-authors: [FOSSGralnia]
+date: 2024-10-06T11:01:00Z
+lastmod: 2024-10-06T11:01:00Z
+title: FOSSGralnia na październik
+draft: false
+authors:
+  - FOSSGralnia
 tags:
   - ogloszenia
 params:
   images:
-    - "halloween-cover.webp"
+    - halloween-cover.webp
 ---
 
 {{< figure src="halloween-cover.webp" alt="Grafika wydarzenia z datą, organizatorem i rozgrywką z gry" >}}
