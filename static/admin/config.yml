@@ -3,6 +3,7 @@
 backend:
   name: gitea
   repo: FOSSGralnia/fossgralnia.pl
+  branch: sveltia
   app_id: 921bc3f0-4773-4dec-8d28-30a743a14704
   base_url: https://codeberg.org
   api_root: https://codeberg.org/api/v1
