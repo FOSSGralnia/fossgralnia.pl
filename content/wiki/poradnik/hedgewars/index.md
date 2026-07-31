@@ -1,12 +1,14 @@
 ---
-date: '2026-07-28T04:35:09+02:00'
-lastmod: '2026-07-28T04:35:09+02:00'
-title: 'Hedgewars'
-draft: false
 weight: 2
+date: 2026-07-28T02:35:00Z
+lastmod: 2026-07-28T02:35:00Z
+title: Hedgewars
+draft: false
+prev: ''
+next: ''
 params:
   images:
-    - "/uploads/games/hedgewars.webp"
+    - /uploads/games/hedgewars.webp
 ---
 
 {{< figure src="/uploads/games/hedgewars.webp" alt="Rozgrywka w Hedgewars" >}}

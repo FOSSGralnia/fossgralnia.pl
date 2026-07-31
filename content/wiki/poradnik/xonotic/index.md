@@ -1,12 +1,14 @@
 ---
-date: '2026-07-28T04:36:52+02:00'
-lastmod: '2026-07-28T04:36:52+02:00'
-title: 'Xonotic'
-draft: false
 weight: 13
+date: 2026-07-28T02:36:00Z
+lastmod: 2026-07-28T02:36:00Z
+title: Xonotic
+draft: false
+prev: ''
+next: ''
 params:
   images:
-    - "/uploads/games/xonotic.webp"
+    - /uploads/games/xonotic.webp
 ---
 
 {{< figure src="/uploads/games/xonotic.webp" alt="Rozgrywka w Xonotic" >}}

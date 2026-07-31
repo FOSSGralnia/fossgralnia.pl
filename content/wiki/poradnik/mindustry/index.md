@@ -1,12 +1,14 @@
 ---
-date: '2026-07-28T04:35:15+02:00'
-lastmod: '2026-07-28T04:35:15+02:00'
-title: 'Mindustry'
-draft: false
 weight: 3
+date: 2026-07-28T02:35:00Z
+lastmod: 2026-07-28T02:35:00Z
+title: Mindustry
+draft: false
+prev: ''
+next: ''
 params:
   images:
-    - "/uploads/games/mindustry.webp"
+    - /uploads/games/mindustry.webp
 ---
 
 {{< figure src="/uploads/games/mindustry.webp" alt="Rozgrywka w Mindustry" >}}
@@ -27,7 +29,7 @@ Dostępna jest też wersja gry dla posiadaczy iPhone w [Apple App Store](https:/
 
 ## Jak się połączyć?
 
-Po uruchomieniu gry przechodzimy do opcji _**Graj**_, a następnie **_Dołącz do gry_**.
+Po uruchomieniu gry przechodzimy do opcji **_Graj_**, a następnie **_Dołącz do gry_**.
 
 {{< figure src="step-1.webp" alt="Krok 1" >}}
 

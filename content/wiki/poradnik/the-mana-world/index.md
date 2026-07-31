@@ -1,12 +1,14 @@
 ---
-date: '2026-07-28T04:36:35+02:00'
-lastmod: '2026-07-28T04:36:35+02:00'
-title: 'The Mana World'
-draft: false
 weight: 11
+date: 2026-07-28T02:36:00Z
+lastmod: 2026-07-28T02:36:00Z
+title: The Mana World
+draft: false
+prev: ''
+next: ''
 params:
   images:
-    - "/uploads/games/the-mana-world.webp"
+    - /uploads/games/the-mana-world.webp
 ---
 
 {{< figure src="/uploads/games/the-mana-world.webp" alt="Rozgrywka w The Mana World" >}}
@@ -23,11 +25,11 @@ Niniejszy poradnik będzie pisany pod kątem klienta **Manaverse**, który jest 
 
 Ponieważ naturą MMORPG jest gra po sieci, gorąco zachęcamy do dołączenia do ogólnodostępnych serwerów. Na potrzeby naszych rozgrywek, będziemy grać na oficjalnym serwerze **The Mana World Classic** dostępnym pod adresem **_server.themanaworld.org_**. Przed grą gorąco zachęcamy do zapoznania się z krótkimi [zasadami serwera](https://policies.themanaworld.org/game-rules/).
 
-Po uruchomieniu gry, wybieramy serwer **_The Mana World Classic_** i klikamy _**Connect**_.
+Po uruchomieniu gry, wybieramy serwer **_The Mana World Classic_** i klikamy **_Connect_**.
 
 {{< figure src="step-1.webp" alt="Krok 1" >}}
 
-Gra przeniesie nas do ekranu logowania. Jeśli mamy już konto, wystarczy podać login i hasło, i kliknąć _**Login**_. Jeśli nie mamy konta, należy kliknąć na opcję **_Register_** po lewej stronie.
+Gra przeniesie nas do ekranu logowania. Jeśli mamy już konto, wystarczy podać login i hasło, i kliknąć **_Login_**. Jeśli nie mamy konta, należy kliknąć na opcję **_Register_** po lewej stronie.
 
 {{< figure src="step-2.webp" alt="Krok 2" >}}
 

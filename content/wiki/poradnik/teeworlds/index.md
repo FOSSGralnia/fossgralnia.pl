@@ -1,12 +1,14 @@
 ---
-date: '2026-07-28T04:36:27+02:00'
-lastmod: '2026-07-28T04:36:27+02:00'
-title: 'Teeworlds'
-draft: false
 weight: 10
+date: 2026-07-28T02:36:00Z
+lastmod: 2026-07-28T02:36:00Z
+title: Teeworlds
+draft: false
+prev: ''
+next: ''
 params:
   images:
-    - "/uploads/games/teeworlds.webp"
+    - /uploads/games/teeworlds.webp
 ---
 
 {{< figure src="/uploads/games/teeworlds.webp" alt="Rozgrywka w Teeworlds" >}}

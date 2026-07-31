@@ -1,12 +1,14 @@
 ---
-date: '2026-07-28T04:36:46+02:00'
-lastmod: '2026-07-28T04:36:46+02:00'
-title: 'Unvanquished'
-draft: false
 weight: 12
+date: 2026-07-28T02:36:00Z
+lastmod: 2026-07-28T02:36:00Z
+title: Unvanquished
+draft: false
+prev: ''
+next: ''
 params:
   images:
-    - "/uploads/games/unvanquished.webp"
+    - /uploads/games/unvanquished.webp
 ---
 
 {{< figure src="/uploads/games/unvanquished.webp" alt="Rozgrywka w Unvanquished" >}}
@@ -21,7 +23,7 @@ Dla użytkowników Linuksa gra możliwa jest również do pobrania z systemowych
 
 ## Jak się połączyć?
 
-Po uruchomieniu gry naciskamy klawisz **~** (nad Tabem) na klawiaturze, żeby uruchomić pole konsoli gry.
+Po uruchomieniu gry naciskamy klawisz **\~** (nad Tabem) na klawiaturze, żeby uruchomić pole konsoli gry.
 
 {{< figure src="step-1.webp" alt="Krok 1" >}}
 

@@ -1,9 +1,11 @@
 ---
-date: '2026-07-28T04:35:37+02:00'
-lastmod: '2026-07-28T04:35:37+02:00'
-title: 'Mumble 🎧'
-draft: false
 weight: 4
+date: 2026-07-28T02:35:00Z
+lastmod: 2026-07-28T02:35:00Z
+title: Mumble 🎧
+draft: false
+prev: ''
+next: ''
 ---
 
 Mumble to komunikator głosowy, który funkcjonalnością przypomina kultowego, lecz komercyjnego TeamSpeak'a czy Ventrillo. Chociaż program jest na rynku już od blisko 18 lat, dalej jest ceniony ze względu na jego elastyczność, lekkość oraz jakość dźwięku, przy jednoczesnym fakcie byciu projektem całkowicie otwartym.
@@ -18,7 +20,7 @@ Posiadacze Linuksa mogą pobrać program zarówno z repozytoriów ich dystrybucj
 
 ## Jak skonfigurować program pod kątem rozmów na FOSSGralni?
 
-Tuż po uruchomieniu Mumble, program przeprowadzi nas przez kilkuetapowy konfigurator ustawień dźwiękowych. Dla optymalnego ustawienia komunikatora pod własne preferencje warto przejść przez ten kreator. Jeśli będziemy chcieli powtórzyć ten proces, istnieje możliwość ponownego otwarcia kreatora poprzez kliknięcie na _**Opcje**_ i _**Kreator ustawień dźwięku**_.
+Tuż po uruchomieniu Mumble, program przeprowadzi nas przez kilkuetapowy konfigurator ustawień dźwiękowych. Dla optymalnego ustawienia komunikatora pod własne preferencje warto przejść przez ten kreator. Jeśli będziemy chcieli powtórzyć ten proces, istnieje możliwość ponownego otwarcia kreatora poprzez kliknięcie na **_Opcje_** i **_Kreator ustawień dźwięku_**.
 
 {{< figure src="step-1.webp" alt="Krok 1" >}}
 

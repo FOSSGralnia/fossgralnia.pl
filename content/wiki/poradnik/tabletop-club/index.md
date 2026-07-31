@@ -1,12 +1,14 @@
 ---
-date: '2026-07-28T04:36:22+02:00'
-lastmod: '2026-07-28T04:36:22+02:00'
-title: 'Tabletop Club'
-draft: false
 weight: 9
+date: 2026-07-28T02:36:00Z
+lastmod: 2026-07-28T02:36:00Z
+title: Tabletop Club
+draft: false
+prev: ''
+next: ''
 params:
   images:
-    - "/uploads/games/tabletop-club.webp"
+    - /uploads/games/tabletop-club.webp
 ---
 
 {{< figure src="/uploads/games/tabletop-club.webp" alt="Rozgrywka w Tabletop Club" >}}
@@ -20,7 +22,7 @@ Użytkownicy Linuksa mogą pobrać grę bezpośrednio jako [Flatpak](https://fla
 W przypadku systemów Windows oraz macOS, zaleca się pobranie gry poprzez [aplikację kliencką itch.io](https://itch.io/app), natomiast w przypadku komputerów z Windows 10 oraz Maków z procesorem Intel, jest również możliwość pobrania gry [ze strony twórcy](https://tabletopclub.net/downloads/).
 
 {{< callout type="warning" >}}
-  W wersji na macOS na urządzeniu z procesorem ARM (M1, M2, M3 itd.), przed uruchomieniem gry należy przejść do folderu zawierającego plik gry (otwieramy klienta itch.io → *Biblioteka* → *Tabletop Club* → ikona zębatki koło przycisku *Uruchom* → przy zainstalowanej wersji *Zarządzaj* → *Otwórz folder w Eksploratorze plików*), następnie otworzyć folder *tabletop-club* → kliknąć prawym przyciskiem myszy na plik *Tabletop Club.app* → wybrać *Informacje* → w oknie informacji wybrać opcję *Otwórz*, używajac *Rosetty*.
+  W wersji na macOS na urządzeniu z procesorem ARM (M1, M2, M3 itd.), przed uruchomieniem gry należy przejść do folderu zawierającego plik gry (otwieramy klienta itch.io → _Biblioteka_ → _Tabletop Club_ → ikona zębatki koło przycisku _Uruchom_ → przy zainstalowanej wersji _Zarządzaj_ → _Otwórz folder w Eksploratorze plików_), następnie otworzyć folder _tabletop-club_ → kliknąć prawym przyciskiem myszy na plik _Tabletop Club.app_ → wybrać _Informacje_ → w oknie informacji wybrać opcję _Otwórz_, używajac _Rosetty_.
 {{< /callout >}}
 
 ## Jak się połączyć?
@@ -36,13 +38,13 @@ Technicznie w czasie samej rozgrywki wieloosobowej, nie jest potrzebny serwer - 
 
 Pokój powinien stworzyć jeden gracz, natomiast nie ma limitu dołączeń do pokoju przez innych graczy. Ważne jest to, aby twórca pokoju posiadał wszystkie zasoby, na których mają grać pozostali gracze.
 
-Aby to zrobić należy uruchomić grę, a następnie wybrać *Gra wieloosobowa* i kliknąć *Utwórz grę*. Po załadowaniu, możemy udostępnić kod pokoju (*Room Code*) pozostałym graczom.
+Aby to zrobić należy uruchomić grę, a następnie wybrać _Gra wieloosobowa_ i kliknąć _Utwórz grę_. Po załadowaniu, możemy udostępnić kod pokoju (_Room Code_) pozostałym graczom.
 
 ### Jak dołączyć do pokoju?
 
-Aby dołączyć do pokoju, potrzebujemy jedynie kodu pokoju (*Room Code*), który otrzymujemy od gracza, który go utworzył. Nie musimy posiadać wgranych zasobów do grania – te musi mieć tylko twórca pokoju.
+Aby dołączyć do pokoju, potrzebujemy jedynie kodu pokoju (_Room Code_), który otrzymujemy od gracza, który go utworzył. Nie musimy posiadać wgranych zasobów do grania – te musi mieć tylko twórca pokoju.
 
-Aby to zrobić należy uruchomić grę, a następnie wybrać *Gra wieloosobowa* i kliknąć *Dołącz do gry*. W tym momencie wpisujemy wyżej wspomniany kod pokoju i potwierdzamy chęć dołączenia przyciskiem *Dołącz do gry*.
+Aby to zrobić należy uruchomić grę, a następnie wybrać _Gra wieloosobowa_ i kliknąć _Dołącz do gry_. W tym momencie wpisujemy wyżej wspomniany kod pokoju i potwierdzamy chęć dołączenia przyciskiem _Dołącz do gry_.
 
 ### Ale ja nie mam z kim grać... 😫
 

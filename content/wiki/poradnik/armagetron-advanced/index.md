@@ -1,13 +1,14 @@
 ---
-date: '2026-07-28T04:34:30+02:00'
-lastmod: '2026-07-28T04:34:30+02:00'
-title: 'Armagetron Advanced'
-draft: false
 weight: 1
+date: 2026-07-28T02:34:00Z
+lastmod: 2026-07-28T02:34:00Z
+title: Armagetron Advanced
+draft: false
 prev: /wiki/poradnik
+next: ''
 params:
   images:
-    - "/uploads/games/armagetron-advanced.webp"
+    - /uploads/games/armagetron-advanced.webp
 ---
 
 {{< figure src="/uploads/games/armagetron-advanced.webp" alt="Rozgrywka w Armagetron Advanced" >}}

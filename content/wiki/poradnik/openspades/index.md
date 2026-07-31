@@ -1,12 +1,14 @@
 ---
-date: '2026-07-28T04:35:59+02:00'
-lastmod: '2026-07-28T04:35:59+02:00'
-title: 'OpenSpades'
-draft: false
 weight: 6
+date: 2026-07-28T02:35:00Z
+lastmod: 2026-07-28T02:35:00Z
+title: OpenSpades
+draft: false
+prev: ''
+next: ''
 params:
   images:
-    - "/uploads/games/openspades.webp"
+    - /uploads/games/openspades.webp
 ---
 
 {{< figure src="/uploads/games/openspades.webp" alt="Rozgrywka w OpenSpades" >}}

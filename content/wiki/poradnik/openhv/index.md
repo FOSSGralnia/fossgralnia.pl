@@ -1,12 +1,14 @@
 ---
-date: '2026-07-28T04:35:44+02:00'
-lastmod: '2026-07-28T04:35:44+02:00'
-title: 'OpenHV'
-draft: false
 weight: 5
+date: 2026-07-28T02:35:00Z
+lastmod: 2026-07-28T02:35:00Z
+title: OpenHV
+draft: false
+prev: ''
+next: ''
 params:
   images:
-    - "/uploads/games/openhv.webp"
+    - /uploads/games/openhv.webp
 ---
 
 {{< figure src="/uploads/games/openhv.webp" alt="Rozgrywka w OpenHV" >}}

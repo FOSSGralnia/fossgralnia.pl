@@ -218,6 +218,144 @@ collections:
           }
         - { name: body, label: Body, required: false, widget: richtext }
 
+  - name: wiki_guides
+    label: Wiki Guides
+    label_singular: Wiki guide
+    icon: dictionary
+    folder: /content/wiki/poradnik
+    path: "{{slug}}/index"
+    preview_path: "/wiki/poradnik/{{slug}}"
+    preview_path_date_field: date
+    media_folder: ""
+    public_folder: ""
+    summary: "{{draft | ternary('(draft)', '')}} _{{date}}_ - **{{title}}**"
+    thumbnail: params.images.*
+    reorder:
+      key: weight
+    fields:
+      - {
+          name: weight,
+          label: Entry order,
+          required: false,
+          preview: false,
+          widget: number,
+        }
+      - {
+          name: date,
+          label: Created at,
+          readonly: true,
+          widget: datetime,
+          default: "{{now}}",
+          input_timezone: utc,
+          output_utc: utc,
+        }
+      - {
+          name: lastmod,
+          label: Modified at,
+          widget: datetime,
+          hint: "Set current date before saving this entry",
+          default: "{{now}}",
+          output_utc: utc,
+        }
+      - {
+          name: title,
+          label: Title,
+          hint: "The title of the wiki entry",
+          default: "Untitled Wiki",
+        }
+      - {
+          name: draft,
+          label: Draft,
+          required: false,
+          preview: false,
+          widget: boolean,
+          hint: "Uncheck when wiki should be published",
+          default: true,
+        }
+      - {
+          name: prev,
+          label: Previous page,
+          required: false,
+          hint: "The optional link to the previous page (useful when a page is outside of the entries list)",
+        }
+      - {
+          name: next,
+          label: Next page,
+          required: false,
+          hint: "The optional link to the next page (useful when a page is outside of the entries list)",
+        }
+      - {
+          name: params,
+          label: Parameters,
+          preview: false,
+          widget: object,
+          fields:
+            [
+              {
+                name: images,
+                label: Cover images,
+                label_singular: Cover image,
+                required: false,
+                widget: list,
+                hint: "The optional cover for Open Graph image",
+                max: 1,
+                thumbnail: "cover",
+                field: { name: cover, label: Cover image, widget: image },
+              },
+            ],
+        }
+      - { name: body, label: Body, widget: richtext }
+
+    sortable_fields:
+      fields: [date, title]
+      default:
+        field: date
+        direction: descending
+
+    view_filters:
+      filters:
+        - name: drafts
+          label: Drafts
+          field: draft
+          pattern: true
+
+    index_file:
+      label: Podstrona Wiki Poradnik
+      fields:
+        - {
+            name: weight,
+            label: Entry order,
+            required: false,
+            preview: false,
+            widget: number,
+          }
+        - {
+            name: date,
+            label: Created at,
+            readonly: true,
+            widget: datetime,
+            default: "{{now}}",
+            input_timezone: utc,
+            output_utc: utc,
+          }
+        - {
+            name: lastmod,
+            label: Modified at,
+            widget: datetime,
+            hint: "Set current date before saving this entry",
+            default: "{{now}}",
+            output_utc: utc,
+          }
+        - { name: title, label: Title, hint: "The title of the wiki entry" }
+        - {
+            name: draft,
+            label: Draft,
+            required: false,
+            widget: boolean,
+            hint: "Uncheck when wiki should be published",
+          }
+        - { name: body, label: Body, required: false, widget: richtext }
+
 singletons:
   - name: home
     label: Strona główna
@@ -226,6 +364,45 @@ singletons:
     fields:
       - { name: title, label: Title, required: false }
       - { name: body, label: Body, widget: richtext }
+
+  - name: wiki
+    label: Strona Wiki
+    file: content/wiki/_index.md
+    icon: book_5
+    fields:
+      - {
+          name: weight,
+          label: Entry order,
+          required: false,
+          preview: false,
+          widget: number,
+        }
+      - {
+          name: date,
+          label: Created at,
+          readonly: true,
+          widget: datetime,
+          default: "{{now}}",
+          input_timezone: utc,
+          output_utc: utc,
+        }
+      - {
+          name: lastmod,
+          label: Modified at,
+          widget: datetime,
+          hint: "Set current date before saving this entry",
+          default: "{{now}}",
+          output_utc: utc,
+        }
+      - { name: title, label: Title, hint: "The title of the wiki entry" }
+      - {
+          name: draft,
+          label: Draft,
+          required: false,
+          widget: boolean,
+          hint: "Uncheck when wiki should be published",
+        }
+      - { name: body, label: Body, required: false, widget: richtext }
 
   - divider: true
 

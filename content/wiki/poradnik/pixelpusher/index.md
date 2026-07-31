@@ -1,12 +1,14 @@
 ---
-date: '2026-07-28T04:36:07+02:00'
-lastmod: '2026-07-28T04:36:07+02:00'
-title: 'Pixelpusher'
-draft: false
 weight: 7
+date: 2026-07-28T02:36:00Z
+lastmod: 2026-07-28T02:36:00Z
+title: Pixelpusher
+draft: false
+prev: ''
+next: ''
 params:
   images:
-    - "/uploads/games/pixelpusher.webp"
+    - /uploads/games/pixelpusher.webp
 ---
 
 {{< figure src="/uploads/games/pixelpusher.webp" alt="Rozgrywka w Pixelpusher" >}}
@@ -21,10 +23,10 @@ Możliwa jest kompilacja gry z kodu źródłowego dostępnego na [Gitlabie](http
 
 ## Jak się połączyć?
 
-Wchodzimy do gry i _strzałkami_ bądź klawiszami _WSAD_ na klawiaturze wybieramy opcję **\[private multiplayer\]**. Po podświetleniu jej naciskamy _Enter_.
+Wchodzimy do gry i _strzałkami_ bądź klawiszami _WSAD_ na klawiaturze wybieramy opcję **[private multiplayer]**. Po podświetleniu jej naciskamy _Enter_.
 
 {{< figure src="step-1.webp" alt="Krok 1" >}}
 
-W menu prywatnego serwera w **server address** należy wpisać `graj.fossgralnia.pl` a następnie w sekcji **name** wpisać preferowaną ksywkę. Żeby dołączyć do serwera, należy przejść do opcji **\[connect\]** i zatwierdzić ją _Enterem_.
+W menu prywatnego serwera w **server address** należy wpisać `graj.fossgralnia.pl` a następnie w sekcji **name** wpisać preferowaną ksywkę. Żeby dołączyć do serwera, należy przejść do opcji **[connect]** i zatwierdzić ją _Enterem_.
 
 {{< figure src="step-2.webp" alt="Krok 2" >}}

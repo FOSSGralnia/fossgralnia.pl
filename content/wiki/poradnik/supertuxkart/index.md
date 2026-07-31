@@ -1,12 +1,14 @@
 ---
-date: '2026-07-28T04:36:15+02:00'
-lastmod: '2026-07-28T04:36:15+02:00'
-title: 'SuperTuxKart'
-draft: false
 weight: 8
+date: 2026-07-28T02:36:00Z
+lastmod: 2026-07-28T02:36:00Z
+title: SuperTuxKart
+draft: false
+prev: ''
+next: ''
 params:
   images:
-    - "/uploads/games/supertuxkart.webp"
+    - /uploads/games/supertuxkart.webp
 ---
 
 {{< figure src="/uploads/games/supertuxkart.webp" alt="Rozgrywka w SuperTuxKart" >}}
