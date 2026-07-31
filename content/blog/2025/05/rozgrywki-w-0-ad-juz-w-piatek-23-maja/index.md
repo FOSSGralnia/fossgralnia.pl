@@ -6,10 +6,10 @@ tags:
   - ogloszenia
 params:
   images:
-    - "/images/games/0ad.webp"
+    - "/uploads/games/0ad.webp"
 ---
 
-{{< figure src="/images/games/0ad.webp" alt="Rozgrywka w 0 A.D." >}}
+{{< figure src="/uploads/games/0ad.webp" alt="Rozgrywka w 0 A.D." >}}
 
 Hej FOSSGracze! 👋
 

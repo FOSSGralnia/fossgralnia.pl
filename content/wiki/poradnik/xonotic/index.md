@@ -4,10 +4,10 @@ title: 'Xonotic'
 weight: 13
 params:
   images:
-    - "/images/games/xonotic.webp"
+    - "/uploads/games/xonotic.webp"
 ---
 
-{{< figure src="/images/games/xonotic.webp" alt="Rozgrywka w Xonotic" >}}
+{{< figure src="/uploads/games/xonotic.webp" alt="Rozgrywka w Xonotic" >}}
 
 **Xonotic** to dynamiczny sieciowy arena shooter, będący forkiem Nexuiz. Celem gry jest zbić zdrowie przeciwnika do zera jak największą liczbę razy (tzw. fragowanie) przy pomocy przeróżnych, futurystycznych broni.
 

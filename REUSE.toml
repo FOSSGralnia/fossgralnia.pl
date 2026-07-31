@@ -13,6 +13,7 @@ SPDX-PackageDownloadLocation = "https://codeberg.org/FOSSGralnia/fossgralnia.pl"
 path = [
   ".gitattributes",
   ".gitignore",
+  ".hugo-version",
   "go.mod",
   "go.sum",
   "hugo.yaml",
@@ -26,7 +27,9 @@ path = [
   "assets/css/custom.css",
   "archetypes/default.md",
   "i18n/pl.yml",
-  "layouts/_partials/custom/footer.html"
+  "layouts/_partials/custom/footer.html",
+  "static/_redirects",
+  "static/site.webmanifest",
 ]
 precedence = "override"
 SPDX-FileCopyrightText = "2026 Michał Korczak <git@omikor.in>"
@@ -53,20 +56,28 @@ SPDX-License-Identifier = "CC-BY-4.0"
 # static dir
 ## brand assets
 [[annotations]]
-path = ["static/*", "static/images/brand/**"]
+path = [
+  "static/android-chrome-192x192.png",
+  "static/android-chrome-512x512.png",
+  "static/apple-touch-icon.png",
+  "static/favicon-16x16.png",
+  "static/favicon-32x32.png",
+  "static/favicon.ico",
+  "static/favicon.svg",
+  "static/uploads/brand/**",
+]
 precedence = "override"
 SPDX-FileCopyrightText = "2024-2026 Ania \"NekoTerrorist\""
 SPDX-License-Identifier = "LicenseRef-AllRightsReserved"
 
+## other assets
 [[annotations]]
-path = "static/site.webmanifest"
-precedence = "override"
-SPDX-FileCopyrightText = "2026 Michał Korczak <git@omikor.in>"
-SPDX-License-Identifier = "EUPL-1.2"
-
-## other images
-[[annotations]]
-path = ["static/images/*", "static/images/games/**"]
+path = [
+  "static/uploads/*",
+  "static/uploads/documents/**",
+  "static/uploads/games/**",
+  "static/uploads/images/**",
+]
 precedence = "override"
 SPDX-FileCopyrightText = "2024-2026 FOSSGralnia"
 SPDX-License-Identifier = "CC-BY-4.0"

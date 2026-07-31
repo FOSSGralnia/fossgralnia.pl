@@ -4,10 +4,10 @@ title: 'OpenHV'
 weight: 5
 params:
   images:
-    - "/images/games/openhv.webp"
+    - "/uploads/games/openhv.webp"
 ---
 
-{{< figure src="/images/games/openhv.webp" alt="Rozgrywka w OpenHV" >}}
+{{< figure src="/uploads/games/openhv.webp" alt="Rozgrywka w OpenHV" >}}
 
 **OpenHV** to dwuwymiarowa strategia czasu rzeczywistego stworzona na silniku OpenRA (otwartego silnika do pierwszych dwóch odsłon serii Command & Conquer), która w zamierzeniu ma być przybliżoną wizją nigdy niewydanej strategii [Hard Vacuum](https://lostgarden.home.blog/2005/03/27/game-post-mortem-hard-vacuum/).
 

@@ -4,7 +4,7 @@ toc: false
 imageZoom: false
 ---
 
-{{< figure src="/images/brand/logo-extended-cut.svg" alt="Baner FOSSGralnii" width="70%" >}}
+{{< figure src="/uploads/brand/logo-extended-cut.svg" alt="Baner FOSSGralnii" width="70%" >}}
 
 **FOSSGralnia** to internetowa inicjatywa, mająca na celu propagowanie gier komputerowych wydawanych na licencjach klasyfikowanych jako _"Free and Open Source Software"_ ( _"Wolne i otwarte oprogramowanie"_) poprzez organizowanie wydarzeń online, jak również offline.
 
@@ -12,7 +12,7 @@ Zależy nam na pokazaniu gier FOSS jako atrakcyjnych alternatyw do tytułów kom
 
 ## A gdyby móc odpalać gry na tak małym sprzęcie?
 
-{{< figure src="/images/mini-pc.webp" alt="Mini PC" width="300" >}}
+{{< figure src="/uploads/images/mini-pc.webp" alt="Mini PC" width="300" >}}
 
 Wiele otwartoźródłowych gier pójdzie nawet na "ziemniakach".
 FOSSGralnia promuje gry, które nie dyskryminują nikogo z powodu mocy komputera.

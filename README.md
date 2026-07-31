@@ -77,16 +77,16 @@ The output will be in the `public/` directory.
 
 ### Assets
 
-You shall put images in the `static/images/` directory.
+You shall put images in the `static/uploads/images/` directory.
 
 > If you write an article and you know that you will not use an asset anywhere else (like a tournament rules PDF file) then you can put that asset into the actual page directory.
 > For example: `content/blog/2024/09/zapisy-do-turnieju-hypersomnia-juz-otwarte/` has a special cover, instructions picture, and a PDF file.
 
 There are some special directories that should be kept clean and neat:
 
-- `static/` - brand images used for favicons, preferably do not touch
-- `static/images/brand/` - brand images - the same - do not put anything there without a reason
-- `static/images/games/` - directory used for shared games pictures, used by wiki and blog (if someone wants to use them) - keep it clean with one picture for a game and related to the wiki website
+- `static/` - brand images used for favicons and extras, do not touch
+- `static/uploads/brand/` - brand images - the same - do not put anything there without a reason
+- `static/uploads/games/` - directory used for shared games pictures, used by wiki and blog (if someone wants to use them) - keep it clean with one picture for a game and related to the wiki website
 
 ### Images
 

@@ -42,7 +42,7 @@ params:
 
   images:
     # Open Graph image
-    - "images/brand/logo-extended-horizontal-solid.webp"
+    - "uploads/brand/logo-extended-horizontal-solid.webp"
 
   # banner:
 
@@ -50,7 +50,7 @@ params:
     displayTitle: true
     displayLogo: true
     logo:
-      path: images/brand/logo.svg
+      path: uploads/brand/logo.svg
       link: /
       width: 65
       height: 65

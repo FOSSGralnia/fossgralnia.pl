@@ -22,7 +22,7 @@ Dla tej części z Was, która jest nieco bardziej kompetytywna mamy dla Was prz
 
 ## Turniej 2v2 w Xonotic — g. 12.15-13.15
 
-{{< figure src="/images/games/xonotic.webp" alt="Rozgrywka w Xonotic" >}}
+{{< figure src="/uploads/games/xonotic.webp" alt="Rozgrywka w Xonotic" >}}
 
 Doskonale zdajemy sobie sprawę, że ciężko jest wielu programistom przełamać lody w realu. Mamy jednak na to nasz własny, FOSSGralniowy sposób: **turniej 2v2 w Xonotica**!
 
@@ -30,7 +30,7 @@ Zasady są bardzo proste: zgłaszacie się u nas na strefie lub w punkcie inform
 
 ## Turniej 1v1 w Hypersomnię — g. 16.05-17.05
 
-{{< figure src="/images/games/hypersomnia.webp" alt="Rozgrywka w Hypersomnia" >}}
+{{< figure src="/uploads/games/hypersomnia.webp" alt="Rozgrywka w Hypersomnia" >}}
 
 Jak mawia przysłowie _"Cudze chwalicie, swego nie znacie"_. Na naszym LANie nie mogłoby zabraknąć stworzonej przez Pythagorasa Hypersomni, będącej w dosłownym znaczeniu tego słowa połączeniem Counter Strike'a z Hotline Miami.
 
@@ -38,7 +38,7 @@ I w tym roku będziecie mieli możliwość sprawdzić się w turnieju organizowa
 
 ## Turniej indywidualny w Hedgewars — g. 18.10-19.10
 
-{{< figure src="/images/games/hedgewars.webp" alt="Rozgrywka w Hedgewars" >}}
+{{< figure src="/uploads/games/hedgewars.webp" alt="Rozgrywka w Hedgewars" >}}
 
 Doskonale wiemy, że po całym dniu konferencji zdecydowana większość z Was będzie padnięta. Dlatego na sam koniec dnia proponujemy Wam już zdecydowanie o wiele luźniejszy turniej. Będą to Hedgewarsy, czyli otwarty odpowiednik kultowych Wormsów. Zagramy klasycznie: jeden lub dwa komputerki (zależnie od uczestników) i tradycyjna rozgrywka w trybie gorącego krzesła.
 
