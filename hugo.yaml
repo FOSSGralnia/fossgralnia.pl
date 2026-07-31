@@ -44,7 +44,9 @@ params:
     # Open Graph image
     - "uploads/brand/logo-extended-horizontal-solid.webp"
 
-  # banner:
+  banner:
+    key: "announcement-1"
+    message: 🎉 Mamy całkiem nową stronę internetową!
 
   navbar:
     displayTitle: true
