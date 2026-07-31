@@ -69,6 +69,8 @@ collections:
                 label: name
                 widget: string
 
+  - divider: true
+
   - name: posts
     label: Blog Posts
     label_singular: Post
@@ -197,3 +199,32 @@ collections:
             hint: "Uncheck when post should be published",
           }
         - { name: body, label: Body, required: false, widget: richtext }
+
+singletons:
+  - name: home
+    label: Strona główna
+    file: content/_index.md
+    icon: home
+    fields:
+      - { name: title, label: Title, required: false }
+      - { name: body, label: Body, widget: richtext }
+
+  - divider: true
+
+  - name: about
+    label: O nas
+    file: content/o-nas/index.md
+    icon: group
+    fields:
+      - { name: title, label: Title }
+      - { name: body, label: Body, widget: richtext }
+
+  - divider: true
+
+  - name: regulamin
+    label: Regulamin
+    file: content/regulamin/index.md
+    icon: gavel
+    fields:
+      - { name: title, label: Title }
+      - { name: body, label: Body, widget: richtext }

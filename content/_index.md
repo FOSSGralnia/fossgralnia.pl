@@ -1,7 +1,7 @@
 ---
 title: ''
-toc: false
 imageZoom: false
+toc: false
 ---
 
 {{< figure src="/uploads/brand/logo-extended-cut.svg" alt="Baner FOSSGralnii" width="70%" >}}
@@ -27,7 +27,7 @@ Wykorzystujemy dwie platformy do komunikacji.
 - **Mumble**, jako komunikator głosowy na potrzeby rozgrywek.
   - Adres: [mumble://audiochat.ftdl.pl](//audiochat.ftdl.pl)
 
-**Dołączając do naszych kanałów zgadzacie się z postanowieniami niniejszego [Regulaminu](/regulamin).**
+**Dołączając do naszych kanałów zgadzacie się z postanowieniami niniejszego** [Regulaminu](/regulamin).
 
 W zależności od zapotrzebowania uwzględniamy możliwość dodania mostów do naszego serwera Matrix, by możliwe było używanie innych otwartych platform. **Nie planujemy korzystania z żadnych własnościowych komunikatorów (np. Discorda czy Telegrama).**
 
