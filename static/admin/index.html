@@ -14,6 +14,57 @@
       if (typeof CMS === 'undefined')
         return setTimeout(registerHooks, 200);
 
+      CMS.registerEditorComponent({
+        id: 'callout',
+        label: 'Callout',
+        icon: 'campaign',
+        fields: [
+          {
+            name: 'type',
+            label: 'Type',
+            widget: 'select',
+            options: ['default', 'info', 'warning', 'error', 'important'],
+            default: 'default',
+          },
+          {
+            name: 'message',
+            label: 'Message',
+            widget: 'markdown',
+          },
+        ],
+
+        pattern:
+          /^{{<\s*callout\s+type="(\w+)"\s*>}}\n?([\s\S]*?)\n?{{<\s*\/callout\s*>}}/m,
+
+        fromBlock: (match) => {
+          const rawMessage = match[2] || '';
+          const unindentedMessage = rawMessage
+            .split('\n')
+            .map((line) => line.replace(/^  /, ''))
+            .join('\n')
+            .trim();
+
+          return {
+            type: match[1],
+            message: unindentedMessage,
+          };
+        },
+
+        toBlock: (data) => {
+          const message = data.message || '';
+          const indentedMessage = message
+            .split('\n')
+            .map((line) => `  ${line}`)
+            .join('\n');
+
+          return `{{< callout type="${data.type || 'default'}" >}}\n${indentedMessage}\n{{< /callout >}}`;
+        },
+
+        toPreview: (data) => {
+          return `{{< callout type="${data.type || 'default'}" >}}\n${data.message || ''}\n{{< /callout >}}`;
+        },
+      });
+
       CMS.registerEventListener({
         name: 'preSave',
         handler: ({ entry }) => {
