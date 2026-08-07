@@ -107,6 +107,7 @@ collections:
           name: date,
           label: Created at,
           readonly: true,
+          preview: false,
           widget: datetime,
           default: "{{now}}",
           output_utc: utc,
@@ -114,8 +115,9 @@ collections:
       - {
           name: lastmod,
           label: Modified at,
+          readonly: true,
+          preview: false,
           widget: datetime,
-          hint: "Set current date before saving this post",
           default: "{{now}}",
           output_utc: utc,
         }
@@ -244,6 +246,7 @@ collections:
           name: date,
           label: Created at,
           readonly: true,
+          preview: false,
           widget: datetime,
           default: "{{now}}",
           input_timezone: utc,
@@ -252,8 +255,9 @@ collections:
       - {
           name: lastmod,
           label: Modified at,
+          readonly: true,
+          preview: false,
           widget: datetime,
-          hint: "Set current date before saving this entry",
           default: "{{now}}",
           output_utc: utc,
         }
@@ -333,6 +337,7 @@ collections:
             name: date,
             label: Created at,
             readonly: true,
+            preview: false,
             widget: datetime,
             default: "{{now}}",
             input_timezone: utc,
@@ -341,8 +346,9 @@ collections:
         - {
             name: lastmod,
             label: Modified at,
+            readonly: true,
+            preview: false,
             widget: datetime,
-            hint: "Set current date before saving this entry",
             default: "{{now}}",
             output_utc: utc,
           }
@@ -381,6 +387,7 @@ singletons:
           name: date,
           label: Created at,
           readonly: true,
+          preview: false,
           widget: datetime,
           default: "{{now}}",
           input_timezone: utc,
@@ -389,8 +396,9 @@ singletons:
       - {
           name: lastmod,
           label: Modified at,
+          readonly: true,
+          preview: false,
           widget: datetime,
-          hint: "Set current date before saving this entry",
           default: "{{now}}",
           output_utc: utc,
         }

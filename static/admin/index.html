@@ -9,6 +9,24 @@
 
 <body>
   <script src="https://unpkg.com/@sveltia/cms/dist/sveltia-cms.js"></script>
+  <script>
+    const registerHooks = () => {
+      if (typeof CMS === 'undefined')
+        return setTimeout(registerHooks, 200);
+
+      CMS.registerEventListener({
+        name: 'preSave',
+        handler: ({ entry }) => {
+          if (entry.hasIn(['data', 'lastmod']))
+            return entry.setIn(['data', 'lastmod'], new Date().toISOString());
+
+          return entry;
+        },
+      });
+    };
+
+    registerHooks();
+  </script>
 </body>
 
 </html>
