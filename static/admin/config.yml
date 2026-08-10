@@ -95,11 +95,11 @@ collections:
     label_singular: Post
     icon: post
     folder: /content/blog
-    path: "{{year}}/{{month}}/{{slug}}/index"
-    preview_path: "/blog/{{year}}/{{month}}/{{slug}}"
+    path: '{{year}}/{{month}}/{{slug}}/index'
+    preview_path: '/blog/{{year}}/{{month}}/{{slug}}'
     preview_path_date_field: date
-    media_folder: ""
-    public_folder: ""
+    media_folder: ''
+    public_folder: ''
     summary: "{{draft | ternary('(draft)', '')}} _{{date}}_ - **{{title}}**"
     thumbnail: params.images.*
     fields:
@@ -109,7 +109,7 @@ collections:
           readonly: true,
           preview: false,
           widget: datetime,
-          default: "{{now}}",
+          default: '{{now}}',
           output_utc: utc,
         }
       - {
@@ -118,14 +118,14 @@ collections:
           readonly: true,
           preview: false,
           widget: datetime,
-          default: "{{now}}",
+          default: '{{now}}',
           output_utc: utc,
         }
       - {
           name: title,
           label: Title,
-          hint: "The title of the blog post",
-          default: "Untitled Post",
+          hint: 'The title of the blog post',
+          default: 'Untitled Post',
         }
       - {
           name: draft,
@@ -133,42 +133,43 @@ collections:
           required: false,
           preview: false,
           widget: boolean,
-          hint: "Uncheck when post should be published",
+          hint: 'Uncheck when post should be published',
           default: true,
         }
       - {
           name: authors,
           label: Authors,
           widget: relation,
-          hint: "Select between 1 and 5 authors",
+          hint: 'Select between 1 and 5 authors',
           collection: data,
           file: authors,
           multiple: true,
           min: 1,
           max: 5,
-          value_field: "{{authors.*.name}}",
-          display_fields: ["{{authors.*.name}}"],
-          search_fields: ["{{authors.*.name}}"],
+          value_field: '{{authors.*.name}}',
+          display_fields: ['{{authors.*.name}}'],
+          search_fields: ['{{authors.*.name}}'],
         }
       - {
           name: tags,
           label: Tags,
           required: false,
           widget: relation,
-          hint: "Select up to 5 optional tags",
+          hint: 'Select up to 5 optional tags',
           collection: data,
           file: tags,
           multiple: true,
           max: 5,
-          value_field: "{{tags.*.name}}",
-          display_fields: ["{{tags.*.name}}"],
-          search_fields: ["{{tags.*.name}}"],
+          value_field: '{{tags.*.name}}',
+          display_fields: ['{{tags.*.name}}'],
+          search_fields: ['{{tags.*.name}}'],
         }
       - {
           name: params,
           label: Parameters,
           preview: false,
           widget: object,
+          collapsed: true,
           fields:
             [
               {
@@ -177,9 +178,9 @@ collections:
                 label_singular: Cover image,
                 required: false,
                 widget: list,
-                hint: "The optional cover for Open Graph image",
+                hint: 'The optional cover for Open Graph image',
                 max: 1,
-                thumbnail: "cover",
+                thumbnail: 'cover',
                 field: { name: cover, label: Cover image, widget: image },
               },
             ],
@@ -210,13 +211,13 @@ collections:
     index_file:
       label: Podstrona Blog
       fields:
-        - { name: title, label: Title, hint: "The title of the blog post" }
+        - { name: title, label: Title, hint: 'The title of the blog post' }
         - {
             name: draft,
             label: Draft,
             required: false,
             widget: boolean,
-            hint: "Uncheck when post should be published",
+            hint: 'Uncheck when post should be published',
           }
         - { name: body, label: Body, required: false, widget: richtext }
 
@@ -225,11 +226,11 @@ collections:
     label_singular: Wiki guide
     icon: dictionary
     folder: /content/wiki/poradnik
-    path: "{{slug}}/index"
-    preview_path: "/wiki/poradnik/{{slug}}"
+    path: '{{slug}}/index'
+    preview_path: '/wiki/poradnik/{{slug}}'
     preview_path_date_field: date
-    media_folder: ""
-    public_folder: ""
+    media_folder: ''
+    public_folder: ''
     summary: "{{draft | ternary('(draft)', '')}} _{{date}}_ - **{{title}}**"
     thumbnail: params.images.*
     reorder:
@@ -248,7 +249,7 @@ collections:
           readonly: true,
           preview: false,
           widget: datetime,
-          default: "{{now}}",
+          default: '{{now}}',
           input_timezone: utc,
           output_utc: utc,
         }
@@ -258,14 +259,14 @@ collections:
           readonly: true,
           preview: false,
           widget: datetime,
-          default: "{{now}}",
+          default: '{{now}}',
           output_utc: utc,
         }
       - {
           name: title,
           label: Title,
-          hint: "The title of the wiki entry",
-          default: "Untitled Wiki",
+          hint: 'The title of the wiki entry',
+          default: 'Untitled Wiki',
         }
       - {
           name: draft,
@@ -273,26 +274,27 @@ collections:
           required: false,
           preview: false,
           widget: boolean,
-          hint: "Uncheck when wiki should be published",
+          hint: 'Uncheck when wiki should be published',
           default: true,
         }
       - {
           name: prev,
           label: Previous page,
           required: false,
-          hint: "The optional link to the previous page (useful when a page is outside of the entries list)",
+          hint: 'The optional link to the previous page (useful when a page is outside of the entries list)',
         }
       - {
           name: next,
           label: Next page,
           required: false,
-          hint: "The optional link to the next page (useful when a page is outside of the entries list)",
+          hint: 'The optional link to the next page (useful when a page is outside of the entries list)',
         }
       - {
           name: params,
           label: Parameters,
           preview: false,
           widget: object,
+          collapsed: true,
           fields:
             [
               {
@@ -301,9 +303,9 @@ collections:
                 label_singular: Cover image,
                 required: false,
                 widget: list,
-                hint: "The optional cover for Open Graph image",
+                hint: 'The optional cover for Open Graph image',
                 max: 1,
-                thumbnail: "cover",
+                thumbnail: 'cover',
                 field: { name: cover, label: Cover image, widget: image },
               },
             ],
@@ -339,7 +341,7 @@ collections:
             readonly: true,
             preview: false,
             widget: datetime,
-            default: "{{now}}",
+            default: '{{now}}',
             input_timezone: utc,
             output_utc: utc,
           }
@@ -349,16 +351,16 @@ collections:
             readonly: true,
             preview: false,
             widget: datetime,
-            default: "{{now}}",
+            default: '{{now}}',
             output_utc: utc,
           }
-        - { name: title, label: Title, hint: "The title of the wiki entry" }
+        - { name: title, label: Title, hint: 'The title of the wiki entry' }
         - {
             name: draft,
             label: Draft,
             required: false,
             widget: boolean,
-            hint: "Uncheck when wiki should be published",
+            hint: 'Uncheck when wiki should be published',
           }
         - { name: body, label: Body, required: false, widget: richtext }
 
@@ -389,7 +391,7 @@ singletons:
           readonly: true,
           preview: false,
           widget: datetime,
-          default: "{{now}}",
+          default: '{{now}}',
           input_timezone: utc,
           output_utc: utc,
         }
@@ -399,16 +401,16 @@ singletons:
           readonly: true,
           preview: false,
           widget: datetime,
-          default: "{{now}}",
+          default: '{{now}}',
           output_utc: utc,
         }
-      - { name: title, label: Title, hint: "The title of the wiki entry" }
+      - { name: title, label: Title, hint: 'The title of the wiki entry' }
       - {
           name: draft,
           label: Draft,
           required: false,
           widget: boolean,
-          hint: "Uncheck when wiki should be published",
+          hint: 'Uncheck when wiki should be published',
         }
       - { name: body, label: Body, required: false, widget: richtext }
 
