@@ -1,5 +1,15 @@
-changeTheme: "Zmień motyw"
-copyright: "Stworzone z 🩵 przez [Michał Korczak](https://omikor.in)"
-lastUpdated: "Ostatnio zaktualizowano"
-poweredBy: "Oparte na Hextra"
-searchPlaceholder: "Wyszukaj..."
+backToTop: 'Wróć do początku'
+changeTheme: 'Zmień motyw'
+copyright: 'Stworzone z 🩵 przez [Michał Korczak](https://omikor.in)'
+dark: 'Ciemny'
+lastUpdated: 'Ostatnio zaktualizowano'
+light: 'Jasny'
+next: 'Następny'
+noResultsFound: 'Nie znaleziono wyników.'
+more: 'Więcej'
+poweredBy: 'Oparte na Hextra'
+previous: 'Poprzedni'
+readMore: 'Czytaj więcej →'
+searchPlaceholder: 'Wyszukaj...'
+system: 'Systemowy'
+tags: 'Tagi'
