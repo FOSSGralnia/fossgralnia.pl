@@ -19,7 +19,6 @@ on:
       - 'go.sum'
       - 'hugo.yaml'
       # Exclude non-build files
-      - '!.forgejo/**'
       - '!.vscode/**'
       - '!licenses/**'
       - '!.gitattributes'
