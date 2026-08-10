@@ -110,6 +110,7 @@ collections:
           preview: false,
           widget: datetime,
           default: '{{now}}',
+          input_timezone: utc,
           output_utc: utc,
         }
       - {
@@ -119,6 +120,7 @@ collections:
           preview: false,
           widget: datetime,
           default: '{{now}}',
+          input_timezone: utc,
           output_utc: utc,
         }
       - {
@@ -260,6 +262,7 @@ collections:
           preview: false,
           widget: datetime,
           default: '{{now}}',
+          input_timezone: utc,
           output_utc: utc,
         }
       - {
@@ -352,6 +355,7 @@ collections:
             preview: false,
             widget: datetime,
             default: '{{now}}',
+            input_timezone: utc,
             output_utc: utc,
           }
         - { name: title, label: Title, hint: 'The title of the wiki entry' }
@@ -402,6 +406,7 @@ singletons:
           preview: false,
           widget: datetime,
           default: '{{now}}',
+          input_timezone: utc,
           output_utc: utc,
         }
       - { name: title, label: Title, hint: 'The title of the wiki entry' }
