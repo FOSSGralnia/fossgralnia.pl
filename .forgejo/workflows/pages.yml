@@ -5,6 +5,7 @@ on:
     branches: ['main']
     paths:
       # Hugo content, assets, and templates
+      - '_vendor/**'
       - 'archetypes/**'
       - 'assets/**'
       - 'content/**'
@@ -49,11 +50,6 @@ jobs:
           lfs: true
           fetch-depth: 0
           persist-credentials: false
-
-      - name: Setup Go
-        uses: actions/setup-go@b7ad1dad31e06c5925ef5d2fc7ad053ef454303e # v7.0.0
-        with:
-          go-version-file: 'go.mod'
 
       - name: Read .hugo-version
         id: hugo-version

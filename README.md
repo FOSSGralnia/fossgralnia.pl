@@ -4,7 +4,7 @@ Nice and tidy website of FOSSGralnia. It uses Hugo with the [Hextra](https://imf
 
 ## Features
 
-This website can be easily edited using [Sveltia CMS](http://sveltiacms.app/) embedded on the [admin page](http://fossgralnia.pl/admin).
+This website can be easily edited using [Sveltia CMS](https://sveltiacms.app/) embedded on the [admin page](https://fossgralnia.pl/admin).
 There, it is possible to modify and work with:
 
 - authors and tags lists
@@ -47,6 +47,13 @@ When we get enough changes and review them, we will merge this branch into the `
 - mise 2026.7.16+
 - prek 0.4+
 
+Optional:
+
+- Go 1.26.5
+
+> Go and Git are essential for managing the go.mod file and updating the theme, though this doesn't happen very often.
+> The theme has been [vendored](https://gohugo.io/hugo-modules/use-modules/#vendor), so Go is not needed to install it.
+
 ### Setup Git LFS
 
 This repository uses Git LFS for binary assets (images, PDFs, etc.) because S3 is too expensive for random people playing free games.
@@ -73,14 +80,6 @@ You can install hooks to automatically run the validation checks:
 prek install
 ```
 
-### Install dependencies
-
-This will install project's dependencies:
-
-```shell
-hugo mod get
-```
-
 ### Basic workflow
 
 ```shell
@@ -101,10 +100,11 @@ hugo server --buildDrafts --disableFastRender
 
 ### Updating the theme
 
-You can update the theme with:
+If you installed the optional Go toolchain, you can update the theme with:
 
 ```shell
 hugo mod get -u
+hugo mod vendor
 hugo mod tidy
 ```
 
