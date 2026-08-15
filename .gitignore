@@ -84,3 +84,7 @@ $RECYCLE.BIN/
 
 # Windows shortcuts
 *.lnk
+
+# ---> Vendored Hugo theme
+# unnecessary theme logotypes that would overwrite any missing favicon
+_vendor/github.com/imfing/hextra/static

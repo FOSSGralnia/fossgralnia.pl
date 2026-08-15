@@ -1,6 +1,6 @@
 minimum_prek_version = "0.4.10"
 
-exclude = { glob = "LICENSES/**" }
+exclude = { glob = ["_vendor/**", "licenses/**", "go.sum", "mise.lock"] }
 
 [update]
 cooldown_days = 7

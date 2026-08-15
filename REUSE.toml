@@ -15,9 +15,7 @@ path = [
   ".gitignore",
   ".hugo-version",
   "go.mod",
-  "go.sum",
   "hugo.yaml",
-  "mise.lock",
   "mise.toml",
   "prek.toml",
   "README.md",
@@ -42,10 +40,20 @@ SPDX-License-Identifier = "EUPL-1.2"
 path = [
   "go.sum",
   "mise.lock",
+  "_vendor/modules.txt",
 ]
 precedence = "override"
 SPDX-FileCopyrightText = "2026 Michał Korczak <git@omikor.in>"
 SPDX-License-Identifier = "EUPL-1.2"
+
+## vendored files
+[[annotations]]
+path = [
+  "_vendor/github.com/imfing/hextra/**",
+]
+precedence = "override"
+SPDX-FileCopyrightText = "2023 Xin"
+SPDX-License-Identifier = "MIT"
 
 ## data files
 [[annotations]]
