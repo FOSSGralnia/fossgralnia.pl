@@ -88,7 +88,12 @@ prek
 
 # Run all pre-commit checks
 prek --all-files
+
+# Run Forgejo Actions checks
+prek run forgejo --all-files
 ```
+
+> The `forgejo-runner-validate` hook (aliased as `forgejo`) compiles a huge project during installation, so it is disabled by default.
 
 ### Working on website
 
