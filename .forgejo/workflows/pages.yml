@@ -15,7 +15,7 @@ on:
       - 'static/**'
       - 'themes/**'
       # Configuration and dependencies
-      - '.forgejo/**'
+      - '.forgejo/workflows/pages.yml'
       - '.hugo-version'
       - 'go.mod'
       - 'go.sum'
