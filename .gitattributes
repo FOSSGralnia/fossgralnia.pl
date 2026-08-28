@@ -131,3 +131,5 @@
 .gitattributes  export-ignore
 .gitignore      export-ignore
 .gitkeep        export-ignore
+
+_vendor/**      linguist-vendored
