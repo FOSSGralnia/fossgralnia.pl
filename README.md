@@ -42,14 +42,14 @@ When we get enough changes and review them, we will merge this branch into the `
 
 ### Requirements
 
-- Hugo 0.164+
+- Hugo 0.165+
 - Git LFS 3.0+
-- mise 2026.7.16+
-- prek 0.4+
+- mise 2026.8.14+
+- prek 0.5+
 
 Optional:
 
-- Go 1.26.5
+- Go 1.27.0+
 
 > Go and Git are essential for managing the go.mod file and updating the theme, though this doesn't happen very often.
 > The theme has been [vendored](https://gohugo.io/hugo-modules/use-modules/#vendor), so Go is not needed to install it.
