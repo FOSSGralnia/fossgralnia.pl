@@ -111,7 +111,6 @@ collections:
           widget: datetime,
           default: '{{now}}',
           input_timezone: utc,
-          output_utc: utc,
         }
       - {
           name: lastmod,
@@ -121,7 +120,6 @@ collections:
           widget: datetime,
           default: '{{now}}',
           input_timezone: utc,
-          output_utc: utc,
         }
       - {
           name: title,
@@ -253,7 +251,6 @@ collections:
           widget: datetime,
           default: '{{now}}',
           input_timezone: utc,
-          output_utc: utc,
         }
       - {
           name: lastmod,
@@ -263,7 +260,6 @@ collections:
           widget: datetime,
           default: '{{now}}',
           input_timezone: utc,
-          output_utc: utc,
         }
       - {
           name: title,
@@ -346,7 +342,6 @@ collections:
             widget: datetime,
             default: '{{now}}',
             input_timezone: utc,
-            output_utc: utc,
           }
         - {
             name: lastmod,
@@ -356,7 +351,6 @@ collections:
             widget: datetime,
             default: '{{now}}',
             input_timezone: utc,
-            output_utc: utc,
           }
         - { name: title, label: Title, hint: 'The title of the wiki entry' }
         - {
@@ -397,7 +391,6 @@ singletons:
           widget: datetime,
           default: '{{now}}',
           input_timezone: utc,
-          output_utc: utc,
         }
       - {
           name: lastmod,
@@ -407,7 +400,6 @@ singletons:
           widget: datetime,
           default: '{{now}}',
           input_timezone: utc,
-          output_utc: utc,
         }
       - { name: title, label: Title, hint: 'The title of the wiki entry' }
       - {
