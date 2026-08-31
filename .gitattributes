@@ -132,4 +132,8 @@
 .gitignore      export-ignore
 .gitkeep        export-ignore
 
-_vendor/**      linguist-vendored
+/_vendor/** linguist-vendored
+/_vendor/modules.txt linguist-generated
+/go.mod linguist-generated
+/go.sum linguist-generated
+/mise.lock linguist-generated
