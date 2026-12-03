@@ -28,7 +28,7 @@ jobs:
           persist-credentials: false
 
       - name: Mirror
-        uses: Omikorin/git-mirror@v1
+        uses: Omikorin/git-mirror@v1.4.1
         with:
           target_repo: 'git@${{ matrix.target_host }}:${{ forgejo.repository }}.git'
           ssh_private_key: ${{ secrets.MIRROR_SSH_KEY }}
