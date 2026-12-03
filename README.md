@@ -49,7 +49,7 @@ When we get enough changes and review them, we will merge this branch into the `
 
 Optional:
 
-- Go 1.27.0+
+- Go 1.27.4+
 
 > Go and Git are essential for managing the go.mod file and updating the theme, though this doesn't happen very often.
 > The theme has been [vendored](https://gohugo.io/hugo-modules/use-modules/#vendor), so Go is not needed to install it.
