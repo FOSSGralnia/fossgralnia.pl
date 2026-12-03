@@ -24,7 +24,7 @@ hooks = [
 
 [[repos]]
 repo = "https://github.com/python-jsonschema/check-jsonschema"
-rev = "12e63946db2c5cfcc9030fac21c3883ba88c6ed8"  # frozen: 0.38.0
+rev = "a76b92851fc9eede9f9bc4073eb55202f34eb0df"  # frozen: 0.39.0
 hooks = [
   # { id = "check-renovate" },
   { id = "check-jsonschema", files = "static/admin/config.yml", args = ["--schemafile", "https://unpkg.com/@sveltia/cms/schema/sveltia-cms.json"] },
@@ -32,7 +32,7 @@ hooks = [
 
 [[repos]]
 repo = "https://code.forgejo.org/forgejo/runner"
-rev = "1a633ad51320631293dfcac99755b13659efe784"  # frozen: v13.0.0
+rev = "0e61343d1cb98d2a381d0d18f34aea408e66e4d2"  # frozen: v13.2.2
 hooks = [
   { id = "forgejo-runner-validate", alias = "forgejo", stages = ["manual"] },
 ]
