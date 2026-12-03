@@ -42,10 +42,10 @@ When we get enough changes and review them, we will merge this branch into the `
 
 ### Requirements
 
-- Hugo 0.165+
+- Hugo 0.171.0+
 - Git LFS 3.0+
 - mise 2026.8.14+
-- prek 0.5+
+- prek 0.6.0+
 
 Optional:
 
