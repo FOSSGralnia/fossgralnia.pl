@@ -1,5 +1,5 @@
 module codeberg.org/FOSSGralnia/fossgralnia.pl
 
-go 1.27.4
+go 1.27.5
 
 require github.com/imfing/hextra v0.13.0 // indirect
